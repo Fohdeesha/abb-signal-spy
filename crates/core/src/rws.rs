@@ -188,6 +188,14 @@ pub fn parse_response(raw: &[u8]) -> Result<Response, RwsError> {
 }
 
 fn parse_prefix(raw: &[u8], at_end: bool) -> Result<Option<Response>, RwsError> {
+    Ok(parse_message(raw, at_end)?.map(|(r, _)| r))
+}
+
+fn has_no_body(status: u16) -> bool {
+    (100..200).contains(&status) || status == 204 || status == 304
+}
+
+pub(crate) fn parse_message(raw: &[u8], at_end: bool) -> Result<Option<(Response, usize)>, RwsError> {
     let bad = |m: &str| RwsError::Format(m.to_string());
     let Some(end) = raw.windows(4).position(|w| w == b"\r\n\r\n") else { return Ok(None) };
     let head = std::str::from_utf8(&raw[..end]).map_err(|_| bad("headers not text"))?;
@@ -199,9 +207,13 @@ fn parse_prefix(raw: &[u8], at_end: bool) -> Result<Option<Response>, RwsError> 
     }
     let status: u16 = parts.next().and_then(|s| s.parse().ok()).ok_or_else(|| bad("no status code"))?;
     let headers: Vec<(String, String)> = lines.filter_map(|l| l.split_once(':')).map(|(n, v)| (n.trim().to_ascii_lowercase(), v.trim().to_string())).collect();
-    let rest = &raw[end + 4..];
+    let head_len = end + 4;
+    let rest = &raw[head_len..];
+    if has_no_body(status) {
+        return Ok(Some((Response { status, headers, body: Vec::new() }, head_len)));
+    }
     let chunked = headers.iter().any(|(n, v)| n == "transfer-encoding" && v.to_ascii_lowercase().contains("chunked"));
-    let body = if chunked {
+    let (body, used) = if chunked {
         let mut body = Vec::new();
         let mut at = 0;
         loop {
@@ -210,22 +222,29 @@ fn parse_prefix(raw: &[u8], at_end: bool) -> Result<Option<Response>, RwsError> 
             let size = usize::from_str_radix(size_text.split(';').next().unwrap_or("").trim(), 16).map_err(|_| bad("a chunk size not a number"))?;
             at = line_end + 2;
             if size == 0 {
+                let Some(trailer_end) = rest.get(at..).and_then(|r| r.windows(2).position(|w| w == b"\r\n")) else {
+                    if at_end {
+                        break;
+                    }
+                    return Ok(None);
+                };
+                at += trailer_end + 2;
                 break;
             }
             let Some(chunk) = rest.get(at..at.checked_add(size).ok_or_else(|| bad("a chunk too large"))?) else { return Ok(None) };
             body.extend_from_slice(chunk);
             at += size + 2;
         }
-        body
+        (body, at.min(rest.len()))
     } else if let Some(n) = headers.iter().find(|(n, _)| n == "content-length").map(|(_, v)| v.parse::<usize>().map_err(|_| bad("a Content-Length not a number"))).transpose()? {
         let Some(b) = rest.get(..n) else { return Ok(None) };
-        b.to_vec()
+        (b.to_vec(), n)
     } else if at_end {
-        rest.to_vec()
+        (rest.to_vec(), rest.len())
     } else {
         return Ok(None);
     };
-    Ok(Some(Response { status, headers, body }))
+    Ok(Some((Response { status, headers, body }, head_len + used)))
 }
 
 pub fn challenge_of(r: &Response) -> Option<Challenge> {

@@ -1,0 +1,2652 @@
+number	group	select	name	rw7_vc	irc5_cell	physical	confidence
+6466	A	axis	Motor angle (measured)	valid	yes	yes	confirmed
+1718	A	axis	Motor speed	valid	yes	yes	strong
+6467	A	axis	Motor angle (ordered)	valid	yes	yes	strong
+8315	A	axis	Motor torque	valid	yes	yes	strong
+8316	A	axis	Motor speed	valid	yes	yes	strong
+8318	A	axis	Motor torque	valid	yes	yes	strong
+9172	A	axis	Motor torque	valid	yes	yes	strong
+2332	A	axis		valid	yes	yes	open
+3672	A	axis	Servo-activity or thermal-load estimate	valid	yes	yes	open
+5722	A	axis		valid	yes	yes	open
+6740	A	axis		valid	yes	yes	open
+7890	A	axis	Ratio-related quantity set, arm axes	valid	yes	yes	open
+7891	A	axis	Ratio-related quantity set, arm axes	valid	yes	yes	open
+7892	A	axis	Ratio-related quantity set, arm axes	valid	yes	yes	open
+7893	A	axis	Ratio-related quantity set, second	valid	yes	yes	open
+7894	A	axis	Ratio-related quantity set, second	valid	yes	yes	open
+7895	A	axis	Ratio-related quantity set, second	valid	yes	yes	open
+8317	A	axis		valid	yes	yes	open
+8390	A	controller	Constant 1024	valid	yes	yes	open
+2905	A	axis		valid	yes	yes	inert
+6833	A	axis		valid	yes	yes	inert
+224	A	axis	Joint angle, reference or measured	valid	yes		confirmed
+516	A	robot	TCP pose, path level (world frame) x	valid	yes		confirmed
+517	A	robot	TCP pose, path level (world frame) y	valid	yes		confirmed
+518	A	robot	TCP pose, path level (world frame) z	valid	yes		confirmed
+519	A	robot	TCP pose, path level (world frame) q1	valid	yes		confirmed
+520	A	robot	TCP pose, path level (world frame) q2	valid	yes		confirmed
+521	A	robot	TCP pose, path level (world frame) q3	valid	yes		confirmed
+522	A	robot	TCP pose, path level (world frame) q4	valid	yes		confirmed
+842	A	robot	TCP pose, path level (world frame) x	valid	yes		confirmed
+843	A	robot	TCP pose, path level (world frame) y	valid	yes		confirmed
+844	A	robot	TCP pose, path level (world frame) z	valid	yes		confirmed
+845	A	robot	TCP pose, path level (world frame) q1	valid	yes		confirmed
+846	A	robot	TCP pose, path level (world frame) q2	valid	yes		confirmed
+847	A	robot	TCP pose, path level (world frame) q3	valid	yes		confirmed
+848	A	robot	TCP pose, path level (world frame) q4	valid	yes		confirmed
+1298	A	axis	Joint angle, reference or measured	valid	yes		confirmed
+4000	A	axis	Position	valid	yes		confirmed
+4001	A	axis	Speed	valid	yes		confirmed
+4002	A	axis	Torque	valid	yes		confirmed
+4003	A	axis	External torque	valid	yes		confirmed
+6000	A	number	Joint reference J1..J6 (EGM)	valid	yes		confirmed
+6001	A	number	Joint reference J1..J6 (EGM)	valid	yes		confirmed
+6002	A	number	Joint reference J1..J6 (EGM)	valid	yes		confirmed
+6003	A	number	Joint reference J1..J6 (EGM)	valid	yes		confirmed
+6004	A	number	Joint reference J1..J6 (EGM)	valid	yes		confirmed
+6005	A	number	Joint reference J1..J6 (EGM)	valid	yes		confirmed
+6008	A	axis	Joint angle, reference or measured	valid	yes		confirmed
+6020	A	number	Joint reference J1..J6 (EGM, duplicate)	valid	yes		confirmed
+6021	A	number	Joint reference J1..J6 (EGM, duplicate)	valid	yes		confirmed
+6022	A	number	Joint reference J1..J6 (EGM, duplicate)	valid	yes		confirmed
+6023	A	number	Joint reference J1..J6 (EGM, duplicate)	valid	yes		confirmed
+6024	A	number	Joint reference J1..J6 (EGM, duplicate)	valid	yes		confirmed
+6025	A	number	Joint reference J1..J6 (EGM, duplicate)	valid	yes		confirmed
+6028	A	axis	Joint angle, reference or measured	valid	yes		confirmed
+6040	A	robot	TCP pose, live x	valid	yes		confirmed
+6041	A	robot	TCP pose, live y	valid	yes		confirmed
+6042	A	robot	TCP pose, live z	valid	yes		confirmed
+6043	A	robot	TCP pose, live q1	valid	yes		confirmed
+6044	A	robot	TCP pose, live q2	valid	yes		confirmed
+6045	A	robot	TCP pose, live q3	valid	yes		confirmed
+6046	A	robot	TCP pose, live q4	valid	yes		confirmed
+6464	A	axis	Motor angle (measured)	valid	yes		confirmed
+7656	A	axis	Motor angle	valid	yes		confirmed
+7861	A	robot	TCP pose, path level (base frame) x	valid	yes		confirmed
+7862	A	robot	TCP pose, path level (base frame) y	valid	yes		confirmed
+7863	A	robot	TCP pose, path level (base frame) z	valid	yes		confirmed
+7864	A	robot	TCP pose, path level (base frame) q1	valid	yes		confirmed
+7865	A	robot	TCP pose, path level (base frame) q2	valid	yes		confirmed
+7866	A	robot	TCP pose, path level (base frame) q3	valid	yes		confirmed
+7867	A	robot	TCP pose, path level (base frame) q4	valid	yes		confirmed
+8861	A	robot	TCP pose, path level (world frame) x	valid	yes		confirmed
+8862	A	robot	TCP pose, path level (world frame) y	valid	yes		confirmed
+8863	A	robot	TCP pose, path level (world frame) z	valid	yes		confirmed
+9876	A	axis	Joint angle, reference or measured	valid	yes		confirmed
+9881	A	robot	TCP pose, path level (world frame) x	valid	yes		confirmed
+9882	A	robot	TCP pose, path level (world frame) y	valid	yes		confirmed
+9883	A	robot	TCP pose, path level (world frame) z	valid	yes		confirmed
+9884	A	robot	TCP pose, path level (world frame) q1	valid	yes		confirmed
+9885	A	robot	TCP pose, path level (world frame) q2	valid	yes		confirmed
+9886	A	robot	TCP pose, path level (world frame) q3	valid	yes		confirmed
+9887	A	robot	TCP pose, path level (world frame) q4	valid	yes		confirmed
+613	A	axis	Motor speed	valid	yes		strong
+1565	A	axis	Motor speed	valid	yes		strong
+1717	A	axis	Motor speed	valid	yes		strong
+2000	A	axis	Torque (legacy number)	valid	yes		strong
+4947	A	axis	Motor torque	valid	yes		strong
+5353	A	axis	Motor speed	valid	yes		strong
+6075	A	axis	Motor speed	valid	yes		strong
+6076	A	axis	Joint speed	valid	yes		strong
+6077	A	axis	Joint speed	valid	yes		strong
+6092	A	axis	Motor angle at last path position	valid	yes		strong
+7569	A	axis	Motor speed	valid	yes		strong
+7578	A	axis	Gravity feed-forward torque	valid	yes		strong
+8780	A	axis	Joint angle (ordered)	valid	yes		strong
+8783	A	axis	Gravity / static torque model (arm side)	valid	yes		strong
+8784	A	axis	Gravity / static torque model (motor side)	valid	yes		strong
+215	A	axis	Torque, reference or delivered	valid	yes		probable
+216	A	axis	Torque, reference or delivered	valid	yes		probable
+217	A	axis	Torque, reference or delivered	valid	yes		probable
+221	A	robot	Work object name	valid	yes		probable
+222	A	robot	Tool name	valid	yes		probable
+225	A	robot	Program position	valid	yes		probable
+318	A	axis	Joint speed (degrees)	valid	yes		probable
+523	A	robot	Robot configuration (path-level pose block) cf1	valid	yes		probable
+524	A	robot	Robot configuration (path-level pose block) cf4	valid	yes		probable
+525	A	robot	Robot configuration (path-level pose block) cf6	valid	yes		probable
+526	A	robot	Robot configuration (path-level pose block) cfx	valid	yes		probable
+849	A	robot	Robot configuration (path-level pose block) cf1	valid	yes		probable
+850	A	robot	Robot configuration (path-level pose block) cf4	valid	yes		probable
+851	A	robot	Robot configuration (path-level pose block) cf6	valid	yes		probable
+852	A	robot	Robot configuration (path-level pose block) cfx	valid	yes		probable
+1612	A	axis	Torque, reference or delivered	valid	yes		probable
+1613	A	axis	Torque, reference or delivered	valid	yes		probable
+1614	A	axis	Torque, reference or delivered	valid	yes		probable
+1615	A	axis	Joint speed (degrees)	valid	yes		probable
+1720	A	axis	Torque limit, upper and lower: upper	valid	yes		probable
+1721	A	axis	Torque limit, upper and lower: lower	valid	yes		probable
+2264	A	axis	Torque limit, active pair: upper	valid	yes		probable
+3556	A	axis	Torque limit, active pair: lower	valid	yes		probable
+6010	A	number	Joint speed J1..J6	valid	yes		probable
+6011	A	number	Joint speed J1..J6	valid	yes		probable
+6012	A	number	Joint speed J1..J6	valid	yes		probable
+6013	A	number	Joint speed J1..J6	valid	yes		probable
+6014	A	number	Joint speed J1..J6	valid	yes		probable
+6015	A	number	Joint speed J1..J6	valid	yes		probable
+6018	A	axis	Joint speed (more copies)	valid	yes		probable
+6030	A	number	Joint speed J1..J6 (duplicate)	valid	yes		probable
+6031	A	number	Joint speed J1..J6 (duplicate)	valid	yes		probable
+6032	A	number	Joint speed J1..J6 (duplicate)	valid	yes		probable
+6033	A	number	Joint speed J1..J6 (duplicate)	valid	yes		probable
+6034	A	number	Joint speed J1..J6 (duplicate)	valid	yes		probable
+6035	A	number	Joint speed J1..J6 (duplicate)	valid	yes		probable
+6038	A	axis	Joint speed (more copies)	valid	yes		probable
+6073	A	axis	Motor angle (variant)	valid	yes		probable
+6074	A	axis	Position offset from the path position	valid	yes		probable
+6078	A	robot	TCP speed	valid	yes		probable
+6079	A	robot	TCP speed	valid	yes		probable
+9305	A	axis	Joint torque (arm side, variant)	valid	yes		probable
+9869	A	robot	Fine point	valid	yes		probable
+9870	A	robot	Zone left	valid	yes		probable
+9871	A	robot	Zone entered	valid	yes		probable
+9872	A	robot	Work object name	valid	yes		probable
+9873	A	robot	Tool name	valid	yes		probable
+9875	A	robot	Program position	valid	yes		probable
+9888	A	robot	Robot configuration (path level) cf1	valid	yes		probable
+9889	A	robot	Robot configuration (path level) cf4	valid	yes		probable
+9890	A	robot	Robot configuration (path level) cf6	valid	yes		probable
+9891	A	robot	Robot configuration (path level) cfx	valid	yes		probable
+218	A	axis		valid	yes		open
+219	A	axis		valid	yes		open
+220	A	axis		valid	yes		open
+226	A	axis		valid	yes		open
+319	A	axis	Torque-related pair	valid	yes		open
+501	A	robot	Path-level block, frozen	valid	yes		open
+502	A	robot	Path-level block, frozen	valid	yes		open
+503	A	robot	Path-level block, frozen	valid	yes		open
+504	A	robot	Path-level block, frozen	valid	yes		open
+505	A	robot	Path-level block, frozen	valid	yes		open
+506	A	robot	Path-level block, frozen	valid	yes		open
+507	A	robot	Path-level block, frozen	valid	yes		open
+508	A	robot	Path-level block, frozen	valid	yes		open
+509	A	robot	Path-level block, frozen	valid	yes		open
+510	A	robot	Path-level block, frozen	valid	yes		open
+511	A	robot	Path-level block, frozen	valid	yes		open
+512	A	robot	Path-level block, frozen	valid	yes		open
+860	A	axis		valid	yes		open
+861	A	axis		valid	yes		open
+863	A	axis		valid	yes		open
+864	A	axis		valid	yes		open
+867	A	axis		valid	yes		open
+882	A	axis	Load-derived quantity, two groups	valid	yes		open
+883	A	axis	Load-derived quantity, two groups	valid	yes		open
+1040	A	axis		valid	yes		open
+1519	A	axis	Per-axis integer, 15 on the arm and 20 on the wrist	valid	yes		open
+1616	A	axis	Torque-related pair	valid	yes		open
+3000	A	axis		valid	yes		open
+3001	A	axis		valid	yes		open
+3010	A	axis		valid	yes		open
+3011	A	axis		valid	yes		open
+3012	A	axis		valid	yes		open
+3146	A	axis	Per-axis constant, arm 2.5 wrist 0.1	valid	yes		open
+3469	A	axis	Per-axis constant, ten times 2002	valid	yes		open
+3800	A	axis		valid	yes		open
+3801	A	axis		valid	yes		open
+4040	A	axis	Normalised fraction	valid	yes		open
+4240	A	axis	Asymmetric per-axis bound pairs	valid	yes		open
+4241	A	axis	Asymmetric per-axis bound pairs	valid	yes		open
+4242	A	robot	Near-zero, motion-only	valid	yes		open
+4243	A	axis	Asymmetric per-axis bound pairs	valid	yes		open
+4244	A	axis	Asymmetric per-axis bound pairs	valid	yes		open
+4245	A	axis	Normalised fraction	valid	yes		open
+4246	A	axis	Normalised fraction	valid	yes		open
+4310	A	axis		valid	yes		open
+4311	A	axis		valid	yes		open
+4312	A	axis		valid	yes		open
+4313	A	axis		valid	yes		open
+4314	A	axis		valid	yes		open
+4315	A	axis		valid	yes		open
+4418	A	robot	Near-zero, motion-only	valid	yes		open
+4769	A	axis		valid	yes		open
+4940	A	robot	Near-zero, motion-only	valid	yes		open
+6070	A	axis		valid	yes		open
+6071	A	axis		valid	yes		open
+6072	A	axis		valid	yes		open
+6091	A	axis		valid	yes		open
+6914	A	axis		valid	yes		open
+7786	A	controller	Constant 35	valid	yes		open
+7901	A	axis	Normalised fraction	valid	yes		open
+8080	A	axis	Load-derived quantity, two groups	valid	yes		open
+8081	A	axis	Load-derived quantity, two groups	valid	yes		open
+8082	A	axis	Load-derived quantity, two groups	valid	yes		open
+8083	A	axis	Load-derived quantity, two groups	valid	yes		open
+8700	A	controller	Constant 0.35513	valid	yes		open
+9150	A	axis	Per-axis scalar, larger than torque	valid	yes		open
+9200	A	axis		valid	no		open
+9201	A	axis		valid	no		open
+9202	A	axis		valid	no		open
+9204	A	axis		valid	no		open
+9300	A	axis		valid	no		open
+9301	A	axis		valid	no		open
+9302	A	axis		valid	no		open
+9303	A	axis		valid	no		open
+9304	A	axis		valid	no		open
+9877	A	axis		valid	yes		open
+9961	A	axis		valid	yes		open
+9962	A	axis		valid	yes		open
+9963	A	axis		valid	yes		open
+9964	A	axis		valid	yes		open
+9965	A	axis		valid	yes		open
+9966	A	axis		valid	yes		open
+223	A	axis		valid	yes		inert
+513	A	axis		valid	yes		inert
+514	A	axis		valid	yes		inert
+515	A	axis		valid	yes		inert
+839	A	axis		valid	yes		inert
+840	A	axis		valid	yes		inert
+841	A	axis		valid	yes		inert
+862	A	axis		valid	yes		inert
+865	A	axis		valid	yes		inert
+866	A	axis		valid	yes		inert
+869	A	axis		valid	yes		inert
+870	A	axis		valid	yes		inert
+871	A	axis		valid	yes		inert
+1041	A	axis		valid	yes		inert
+1042	A	axis		valid	yes		inert
+1043	A	axis		valid	yes		inert
+1101	A	controller	Inert on this installation	valid	yes		inert
+1102	A	controller	Inert on this installation	valid	yes		inert
+1103	A	controller	Inert on this installation	valid	yes		inert
+1104	A	controller	Inert on this installation	valid	yes		inert
+1105	A	controller	Inert on this installation	valid	yes		inert
+1106	A	controller	Inert on this installation	valid	yes		inert
+1107	A	controller	Inert on this installation	valid	yes		inert
+1108	A	controller	Inert on this installation	valid	yes		inert
+1109	A	controller	Inert on this installation	valid	yes		inert
+1110	A	controller	Inert on this installation	valid	yes		inert
+1111	A	controller	Inert on this installation	valid	yes		inert
+1112	A	controller	Inert on this installation	valid	yes		inert
+1113	A	controller	Inert on this installation	valid	yes		inert
+1114	A	controller	Inert on this installation	valid	yes		inert
+1115	A	controller	Inert on this installation	valid	yes		inert
+1116	A	controller	Inert on this installation	valid	yes		inert
+2448	A	axis		valid	yes		inert
+2978	A	axis		valid	yes		inert
+3045	A	axis		valid	yes		inert
+3191	A	axis		valid	yes		inert
+3819	A	axis		valid	yes		inert
+4008	A	axis		valid	yes		inert
+4238	A	axis		valid	yes		inert
+4239	A	axis		valid	yes		inert
+6006	A	axis		valid	yes		inert
+6026	A	axis		valid	yes		inert
+7190	A	controller	Inert on this installation	valid	yes		inert
+7191	A	controller	Inert on this installation	valid	yes		inert
+7192	A	controller	Inert on this installation	valid	yes		inert
+7193	A	controller	Inert on this installation	valid	yes		inert
+7475	A	axis		valid	yes		inert
+7476	A	axis		valid	yes		inert
+7734	A	axis		valid	yes		inert
+7803	A	axis		valid	yes		inert
+7804	A	axis		valid	yes		inert
+7805	A	axis		valid	yes		inert
+7806	A	axis		valid	yes		inert
+8781	A	axis		valid	yes		inert
+8782	A	axis		valid	yes		inert
+8872	A	axis		valid	yes		inert
+9672	A	axis		valid	yes		inert
+9862	A	controller	Inert on this installation	valid	yes		inert
+9863	A	controller	Inert on this installation	valid	yes		inert
+9864	A	controller	Inert on this installation	valid	yes		inert
+9865	A	controller	Inert on this installation	valid	yes		inert
+9874	A	axis		valid	yes		inert
+9878	A	axis		valid	yes		inert
+9879	A	axis		valid	yes		inert
+9880	A	axis		valid	yes		inert
+2211	A	unknown		valid			
+2212	A	unknown		valid			
+2213	A	unknown		valid			
+2214	A	unknown		valid			
+2215	A	unknown		valid			
+2216	A	unknown		valid			
+2217	A	unknown		valid			
+2218	A	unknown		valid			
+2219	A	unknown		valid			
+2220	A	unknown		valid			
+2221	A	unknown		valid			
+2222	A	unknown		valid			
+2223	A	unknown		valid			
+2224	A	unknown		valid			
+2225	A	unknown		valid			
+2800	A	unknown		valid			
+3546	A	unknown		valid			
+4247	A	unknown		valid			
+5363	A	unknown		valid			
+5447	A	unknown		valid			
+5448	A	unknown		valid			
+5449	A	unknown		valid			
+5450	A	unknown		valid			
+5451	A	unknown		valid			
+5452	A	unknown		valid			
+5453	A	unknown		valid			
+5454	A	unknown		valid			
+5455	A	unknown		valid			
+5456	A	unknown		valid			
+5457	A	unknown		valid			
+5460	A	unknown		valid			
+5461	A	unknown		valid			
+5462	A	unknown		valid			
+5463	A	unknown		valid			
+5464	A	unknown		valid			
+5465	A	unknown		valid			
+5466	A	unknown		valid			
+5467	A	unknown		valid			
+5468	A	unknown		valid			
+5469	A	unknown		valid			
+5470	A	unknown		valid			
+5471	A	unknown		valid			
+5472	A	unknown		valid			
+5473	A	unknown		valid			
+5474	A	unknown		valid			
+5475	A	unknown		valid			
+5476	A	unknown		valid			
+5477	A	unknown		valid			
+5478	A	unknown		valid			
+5500	A	unknown		valid			
+5501	A	unknown		valid			
+5502	A	unknown		valid			
+5503	A	unknown		valid			
+5504	A	unknown		valid			
+5505	A	unknown		valid			
+5506	A	unknown		valid			
+5507	A	unknown		valid			
+5508	A	unknown		valid			
+5509	A	unknown		valid			
+5510	A	unknown		valid			
+5511	A	unknown		valid			
+5512	A	unknown		valid			
+5656	A	unknown		valid			
+5657	A	unknown		valid			
+5710	A	unknown		valid			
+7290	A	unknown		valid			
+7588	A	unknown		valid			
+7666	A	unknown		valid			
+7750	A	unknown		valid			
+8084	A	unknown		valid			
+9091	A	unknown		valid			
+11000	A	unknown		valid			
+11600	A	unknown		valid			
+11601	A	unknown		valid			
+11602	A	unknown		valid			
+11603	A	unknown		valid			
+11604	A	unknown		valid			
+11609	A	unknown		valid			
+11610	A	unknown		valid			
+11611	A	unknown		valid			
+11612	A	unknown		valid			
+11613	A	unknown		valid			
+11614	A	unknown		valid			
+11615	A	unknown		valid			
+11616	A	unknown		valid			
+11617	A	unknown		valid			
+11618	A	unknown		valid			
+11619	A	unknown		valid			
+11620	A	unknown		valid			
+11621	A	unknown		valid			
+11622	A	unknown		valid			
+11623	A	unknown		valid			
+11624	A	unknown		valid			
+11625	A	unknown		valid			
+11626	A	unknown		valid			
+11627	A	unknown		valid			
+11628	A	unknown		valid			
+11629	A	unknown		valid			
+11630	A	unknown		valid			
+11631	A	unknown		valid			
+11632	A	unknown		valid			
+15000	A	unknown		valid			
+15001	A	unknown		valid			
+15002	A	unknown		valid			
+15003	A	unknown		valid			
+15004	A	unknown		valid			
+15005	A	unknown		valid			
+15006	A	unknown		valid			
+15007	A	unknown		valid			
+16500	A	unknown		valid			
+16501	A	unknown		valid			
+16502	A	unknown		valid			
+16503	A	unknown		valid			
+16550	A	unknown		valid			
+16551	A	unknown		valid			
+16552	A	unknown		valid			
+20011	A	unknown		valid			
+20012	A	unknown		valid			
+20013	A	unknown		valid			
+20014	A	unknown		valid			
+20015	A	unknown		valid			
+20016	A	unknown		valid			
+20017	A	unknown		valid			
+20018	A	unknown		valid			
+20021	A	family		valid			
+20022	A	family		valid			
+20023	A	family		valid			
+20024	A	family		valid			
+20025	A	family		valid			
+20026	A	family		valid			
+20027	A	family		valid			
+20028	A	family		valid			
+20031	A	family		valid			
+20032	A	family		valid			
+20033	A	family		valid			
+20034	A	family		valid			
+20035	A	family		valid			
+20036	A	family		valid			
+20037	A	family		valid			
+20038	A	family		valid			
+20041	A	family		valid			
+20042	A	family		valid			
+20043	A	family		valid			
+20044	A	family		valid			
+20045	A	family		valid			
+20046	A	family		valid			
+20047	A	family		valid			
+20048	A	family		valid			
+20051	A	family		valid			
+20052	A	family		valid			
+20053	A	family		valid			
+20054	A	family		valid			
+20055	A	family		valid			
+20056	A	family		valid			
+20057	A	family		valid			
+20058	A	family		valid			
+20061	A	family		valid			
+20062	A	family		valid			
+20063	A	family		valid			
+20064	A	family		valid			
+20065	A	family		valid			
+20066	A	family		valid			
+20067	A	family		valid			
+20068	A	family		valid			
+20071	A	family		valid			
+20072	A	family		valid			
+20073	A	family		valid			
+20074	A	family		valid			
+20075	A	family		valid			
+20076	A	family		valid			
+20077	A	family		valid			
+20078	A	family		valid			
+20081	A	family		valid			
+20082	A	family		valid			
+20083	A	family		valid			
+20084	A	family		valid			
+20085	A	family		valid			
+20086	A	family		valid			
+20087	A	family		valid			
+20088	A	family		valid			
+20091	A	family		valid			
+20092	A	family		valid			
+20093	A	family		valid			
+20094	A	family		valid			
+20095	A	family		valid			
+20096	A	family		valid			
+20097	A	family		valid			
+20098	A	family		valid			
+20101	A	family		valid			
+20102	A	family		valid			
+20103	A	family		valid			
+20104	A	family		valid			
+20105	A	family		valid			
+20106	A	family		valid			
+20107	A	family		valid			
+20108	A	family		valid			
+20111	A	family		valid			
+20112	A	family		valid			
+20113	A	family		valid			
+20114	A	family		valid			
+20115	A	family		valid			
+20116	A	family		valid			
+20117	A	family		valid			
+20118	A	family		valid			
+20121	A	family		valid			
+20122	A	family		valid			
+20123	A	family		valid			
+20124	A	family		valid			
+20125	A	family		valid			
+20126	A	family		valid			
+20127	A	family		valid			
+20128	A	family		valid			
+20131	A	family		valid			
+20132	A	family		valid			
+20133	A	family		valid			
+20134	A	family		valid			
+20135	A	family		valid			
+20136	A	family		valid			
+20137	A	family		valid			
+20138	A	family		valid			
+20141	A	family		valid			
+20142	A	family		valid			
+20143	A	family		valid			
+20144	A	family		valid			
+20145	A	family		valid			
+20146	A	family		valid			
+20147	A	family		valid			
+20148	A	family		valid			
+20151	A	family		valid			
+20152	A	family		valid			
+20153	A	family		valid			
+20154	A	family		valid			
+20155	A	family		valid			
+20156	A	family		valid			
+20157	A	family		valid			
+20158	A	family		valid			
+20161	A	family		valid			
+20162	A	family		valid			
+20163	A	family		valid			
+20164	A	family		valid			
+20165	A	family		valid			
+20166	A	family		valid			
+20167	A	family		valid			
+20168	A	family		valid			
+20171	A	family		valid			
+20172	A	family		valid			
+20173	A	family		valid			
+20174	A	family		valid			
+20175	A	family		valid			
+20176	A	family		valid			
+20177	A	family		valid			
+20178	A	family		valid			
+20181	A	family		valid			
+20182	A	family		valid			
+20183	A	family		valid			
+20184	A	family		valid			
+20185	A	family		valid			
+20186	A	family		valid			
+20187	A	family		valid			
+20188	A	family		valid			
+20191	A	family		valid			
+20192	A	family		valid			
+20193	A	family		valid			
+20194	A	family		valid			
+20195	A	family		valid			
+20196	A	family		valid			
+20197	A	family		valid			
+20198	A	family		valid			
+20201	A	family		valid			
+20202	A	family		valid			
+20203	A	family		valid			
+20204	A	family		valid			
+20205	A	family		valid			
+20206	A	family		valid			
+20207	A	family		valid			
+20208	A	family		valid			
+20211	A	family		valid			
+20212	A	family		valid			
+20213	A	family		valid			
+20214	A	family		valid			
+20215	A	family		valid			
+20216	A	family		valid			
+20217	A	family		valid			
+20218	A	family		valid			
+20221	A	family		valid			
+20222	A	family		valid			
+20223	A	family		valid			
+20224	A	family		valid			
+20225	A	family		valid			
+20226	A	family		valid			
+20227	A	family		valid			
+20228	A	family		valid			
+20231	A	family		valid			
+20232	A	family		valid			
+20233	A	family		valid			
+20234	A	family		valid			
+20235	A	family		valid			
+20236	A	family		valid			
+20237	A	family		valid			
+20238	A	family		valid			
+20241	A	family		valid			
+20242	A	family		valid			
+20243	A	family		valid			
+20244	A	family		valid			
+20245	A	family		valid			
+20246	A	family		valid			
+20247	A	family		valid			
+20248	A	family		valid			
+20251	A	family		valid			
+20252	A	family		valid			
+20253	A	family		valid			
+20254	A	family		valid			
+20255	A	family		valid			
+20256	A	family		valid			
+20257	A	family		valid			
+20258	A	family		valid			
+20261	A	family		valid			
+20262	A	family		valid			
+20263	A	family		valid			
+20264	A	family		valid			
+20265	A	family		valid			
+20266	A	family		valid			
+20267	A	family		valid			
+20268	A	family		valid			
+20271	A	family		valid			
+20272	A	family		valid			
+20273	A	family		valid			
+20274	A	family		valid			
+20275	A	family		valid			
+20276	A	family		valid			
+20277	A	family		valid			
+20278	A	family		valid			
+20281	A	family		valid			
+20282	A	family		valid			
+20283	A	family		valid			
+20284	A	family		valid			
+20285	A	family		valid			
+20286	A	family		valid			
+20287	A	family		valid			
+20288	A	family		valid			
+20291	A	family		valid			
+20292	A	family		valid			
+20293	A	family		valid			
+20294	A	family		valid			
+20295	A	family		valid			
+20296	A	family		valid			
+20297	A	family		valid			
+20298	A	family		valid			
+20301	A	family		valid			
+20302	A	family		valid			
+20303	A	family		valid			
+20304	A	family		valid			
+20305	A	family		valid			
+20306	A	family		valid			
+20307	A	family		valid			
+20308	A	family		valid			
+30011	A	unknown		valid			
+30012	A	unknown		valid			
+30013	A	unknown		valid			
+30014	A	unknown		valid			
+30015	A	unknown		valid			
+30016	A	unknown		valid			
+30017	A	unknown		valid			
+30018	A	unknown		valid			
+30021	A	family		valid			
+30022	A	family		valid			
+30023	A	family		valid			
+30024	A	family		valid			
+30025	A	family		valid			
+30026	A	family		valid			
+30027	A	family		valid			
+30028	A	family		valid			
+30031	A	family		valid			
+30032	A	family		valid			
+30033	A	family		valid			
+30034	A	family		valid			
+30035	A	family		valid			
+30036	A	family		valid			
+30037	A	family		valid			
+30038	A	family		valid			
+30041	A	family		valid			
+30042	A	family		valid			
+30043	A	family		valid			
+30044	A	family		valid			
+30045	A	family		valid			
+30046	A	family		valid			
+30047	A	family		valid			
+30048	A	family		valid			
+30051	A	family		valid			
+30052	A	family		valid			
+30053	A	family		valid			
+30054	A	family		valid			
+30055	A	family		valid			
+30056	A	family		valid			
+30057	A	family		valid			
+30058	A	family		valid			
+30061	A	family		valid			
+30062	A	family		valid			
+30063	A	family		valid			
+30064	A	family		valid			
+30065	A	family		valid			
+30066	A	family		valid			
+30067	A	family		valid			
+30068	A	family		valid			
+30071	A	family		valid			
+30072	A	family		valid			
+30073	A	family		valid			
+30074	A	family		valid			
+30075	A	family		valid			
+30076	A	family		valid			
+30077	A	family		valid			
+30078	A	family		valid			
+30081	A	family		valid			
+30082	A	family		valid			
+30083	A	family		valid			
+30084	A	family		valid			
+30085	A	family		valid			
+30086	A	family		valid			
+30087	A	family		valid			
+30088	A	family		valid			
+30091	A	family		valid			
+30092	A	family		valid			
+30093	A	family		valid			
+30094	A	family		valid			
+30095	A	family		valid			
+30096	A	family		valid			
+30097	A	family		valid			
+30098	A	family		valid			
+30101	A	family		valid			
+30102	A	family		valid			
+30103	A	family		valid			
+30104	A	family		valid			
+30105	A	family		valid			
+30106	A	family		valid			
+30107	A	family		valid			
+30108	A	family		valid			
+30111	A	family		valid			
+30112	A	family		valid			
+30113	A	family		valid			
+30114	A	family		valid			
+30115	A	family		valid			
+30116	A	family		valid			
+30117	A	family		valid			
+30118	A	family		valid			
+30121	A	family		valid			
+30122	A	family		valid			
+30123	A	family		valid			
+30124	A	family		valid			
+30125	A	family		valid			
+30126	A	family		valid			
+30127	A	family		valid			
+30128	A	family		valid			
+30131	A	family		valid			
+30132	A	family		valid			
+30133	A	family		valid			
+30134	A	family		valid			
+30135	A	family		valid			
+30136	A	family		valid			
+30137	A	family		valid			
+30138	A	family		valid			
+30141	A	family		valid			
+30142	A	family		valid			
+30143	A	family		valid			
+30144	A	family		valid			
+30145	A	family		valid			
+30146	A	family		valid			
+30147	A	family		valid			
+30148	A	family		valid			
+30151	A	family		valid			
+30152	A	family		valid			
+30153	A	family		valid			
+30154	A	family		valid			
+30155	A	family		valid			
+30156	A	family		valid			
+30157	A	family		valid			
+30158	A	family		valid			
+30161	A	family		valid			
+30162	A	family		valid			
+30163	A	family		valid			
+30164	A	family		valid			
+30165	A	family		valid			
+30166	A	family		valid			
+30167	A	family		valid			
+30168	A	family		valid			
+30171	A	family		valid			
+30172	A	family		valid			
+30173	A	family		valid			
+30174	A	family		valid			
+30175	A	family		valid			
+30176	A	family		valid			
+30177	A	family		valid			
+30178	A	family		valid			
+30181	A	family		valid			
+30182	A	family		valid			
+30183	A	family		valid			
+30184	A	family		valid			
+30185	A	family		valid			
+30186	A	family		valid			
+30187	A	family		valid			
+30188	A	family		valid			
+30191	A	family		valid			
+30192	A	family		valid			
+30193	A	family		valid			
+30194	A	family		valid			
+30195	A	family		valid			
+30196	A	family		valid			
+30197	A	family		valid			
+30198	A	family		valid			
+30201	A	family		valid			
+30202	A	family		valid			
+30203	A	family		valid			
+30204	A	family		valid			
+30205	A	family		valid			
+30206	A	family		valid			
+30207	A	family		valid			
+30208	A	family		valid			
+30211	A	family		valid			
+30212	A	family		valid			
+30213	A	family		valid			
+30214	A	family		valid			
+30215	A	family		valid			
+30216	A	family		valid			
+30217	A	family		valid			
+30218	A	family		valid			
+30221	A	family		valid			
+30222	A	family		valid			
+30223	A	family		valid			
+30224	A	family		valid			
+30225	A	family		valid			
+30226	A	family		valid			
+30227	A	family		valid			
+30228	A	family		valid			
+30231	A	family		valid			
+30232	A	family		valid			
+30233	A	family		valid			
+30234	A	family		valid			
+30235	A	family		valid			
+30236	A	family		valid			
+30237	A	family		valid			
+30238	A	family		valid			
+30241	A	family		valid			
+30242	A	family		valid			
+30243	A	family		valid			
+30244	A	family		valid			
+30245	A	family		valid			
+30246	A	family		valid			
+30247	A	family		valid			
+30248	A	family		valid			
+30251	A	family		valid			
+30252	A	family		valid			
+30253	A	family		valid			
+30254	A	family		valid			
+30255	A	family		valid			
+30256	A	family		valid			
+30257	A	family		valid			
+30258	A	family		valid			
+30261	A	family		valid			
+30262	A	family		valid			
+30263	A	family		valid			
+30264	A	family		valid			
+30265	A	family		valid			
+30266	A	family		valid			
+30267	A	family		valid			
+30268	A	family		valid			
+30271	A	family		valid			
+30272	A	family		valid			
+30273	A	family		valid			
+30274	A	family		valid			
+30275	A	family		valid			
+30276	A	family		valid			
+30277	A	family		valid			
+30278	A	family		valid			
+30281	A	family		valid			
+30282	A	family		valid			
+30283	A	family		valid			
+30284	A	family		valid			
+30285	A	family		valid			
+30286	A	family		valid			
+30287	A	family		valid			
+30288	A	family		valid			
+30291	A	family		valid			
+30292	A	family		valid			
+30293	A	family		valid			
+30294	A	family		valid			
+30295	A	family		valid			
+30296	A	family		valid			
+30297	A	family		valid			
+30298	A	family		valid			
+30301	A	family		valid			
+30302	A	family		valid			
+30303	A	family		valid			
+30304	A	family		valid			
+30305	A	family		valid			
+30306	A	family		valid			
+30307	A	family		valid			
+30308	A	family		valid			
+102	B	controller	dig_input1	unavailable	yes	yes	confirmed
+103	B	controller	dig_input2	unavailable	yes	yes	confirmed
+1757	B	axis	Resolver angle, unwrapped	unavailable	yes	yes	confirmed
+3986	B	axis	Resolver angle, unwrapped	unavailable	yes	yes	confirmed
+4090	B	axis	Resolver angle, unwrapped	unavailable	yes	yes	confirmed
+5000	B	axis	Resolver angle	unavailable	yes	yes	confirmed
+5019	B	module	DC-link voltage (duplicate)	unavailable	yes	yes	confirmed
+5020	B	axis	PWM duty ratio, phases U/V/W: leg 1	unavailable	yes	yes	confirmed
+5021	B	axis	PWM duty ratio, phases U/V/W: leg 2	unavailable	yes	yes	confirmed
+5022	B	axis	PWM duty ratio, phases U/V/W: leg 3	unavailable	yes	yes	confirmed
+5027	B	module	DC-link voltage	unavailable	yes	yes	confirmed
+5028	B	axis	Electrical angle	unavailable	yes	yes	confirmed
+5029	B	axis	Electrical angle	unavailable	yes	yes	confirmed
+5138	B	axis	Resolver angle	unavailable	yes	yes	confirmed
+6465	B	axis	Motor angle (measured)	unavailable	yes	yes	confirmed
+7022	B	axis	Electrical angle	unavailable	yes	yes	confirmed
+7325	B	axis	Resolver angle	unavailable	yes	yes	confirmed
+970	B	axis	Motor torque	unavailable	yes	yes	strong
+1224	B	robot	Sentinel / uninitialised	unavailable	yes	yes	strong
+1225	B	axis	Not-a-number	unavailable	yes	yes	strong
+2520	B	axis	Motor speed	unavailable	yes	yes	strong
+3626	B	robot	Sentinel / uninitialised	unavailable	yes	yes	strong
+3962	B	axis	Internal channel index	unavailable	yes	yes	strong
+4236	B	controller	Sentinel -1	unavailable	yes	yes	strong
+4237	B	controller	Sentinel -1	unavailable	yes	yes	strong
+5001	B	axis	Motor torque	unavailable	yes	yes	strong
+5002	B	axis	Motor speed	unavailable	yes	yes	strong
+5011	B	axis	Motor speed	unavailable	yes	yes	strong
+5197	B	axis	Motor speed	unavailable	yes	yes	strong
+5345	B	axis	Motor speed	unavailable	yes	yes	strong
+5697	B	axis	Motor speed	unavailable	yes	yes	strong
+5812	B	robot	Sentinel / uninitialised	unavailable	yes	yes	strong
+6762	B	axis	Motor speed	unavailable	yes	yes	strong
+7036	B	robot	Sentinel / uninitialised	unavailable	yes	yes	strong
+7070	B	axis	Motor speed	unavailable	yes	yes	strong
+7171	B	axis	Motor torque	unavailable	yes	yes	strong
+8011	B	robot	Sentinel / uninitialised	unavailable	yes	yes	strong
+8332	B	axis	Motor torque	unavailable	yes	yes	strong
+8665	B	axis	Motor torque	unavailable	yes	yes	strong
+8765	B	robot	Sentinel / uninitialised	unavailable	yes	yes	strong
+9378	B	axis	Motor speed	unavailable	yes	yes	strong
+9560	B	axis	Motor torque	unavailable	yes	yes	strong
+9905	B	controller	16-bit counter 1	unavailable	yes	yes	strong
+9906	B	controller	16-bit counter 2	unavailable	yes	yes	strong
+1246	B	axis	Motor current	unavailable	yes	yes	probable
+2299	B	axis	Motor torque (further copies)	unavailable	yes	yes	probable
+4635	B	axis	Iq (torque-producing current)	unavailable	yes	yes	probable
+5003	B	axis	Motor current	unavailable	yes	yes	probable
+5004	B	axis	Motor current	unavailable	yes	yes	probable
+5005	B	axis	Iq (torque-producing current)	unavailable	yes	yes	probable
+5013	B	axis	Uq (quadrature voltage)	unavailable	yes	yes	probable
+6745	B	axis	Torque feed-forward	unavailable	yes	yes	probable
+8269	B	module	DC-link voltage (variant)	unavailable	yes	yes	probable
+9568	B	axis	Motor torque (further copies)	unavailable	yes	yes	probable
+9800	B	axis	Per-axis duty or thermal-load factor	unavailable	yes	yes	probable
+9801	B	axis	Per-axis duty or thermal-load factor	unavailable	yes	yes	probable
+9802	B	axis	Per-axis duty or thermal-load factor	unavailable	yes	yes	probable
+815	B	axis		unavailable	yes	yes	open
+1188	B	axis		unavailable	yes	yes	open
+1264	B	axis		unavailable	yes	yes	open
+1400	B	axis		unavailable	yes	yes	open
+1401	B	axis	Per-axis derating factor	unavailable	yes	yes	open
+1402	B	axis	Per-axis derating factor	unavailable	yes	yes	open
+1403	B	axis		unavailable	yes	yes	open
+1404	B	axis		unavailable	yes	yes	open
+1531	B	axis		unavailable	yes	yes	open
+1694	B	robot	Per-robot constant	unavailable	yes	yes	open
+1887	B	axis		unavailable	yes	yes	open
+2002	B	axis	Per-axis constant, arm 2.5 wrist 0.1	unavailable	yes	yes	open
+2126	B	axis		unavailable	yes	yes	open
+2772	B	axis		unavailable	yes	yes	open
+3680	B	axis		unavailable	yes	yes	open
+3896	B	axis		unavailable	yes	yes	open
+4079	B	axis		unavailable	yes	yes	open
+4159	B	axis	Per-axis constant, ten times 2002	unavailable	yes	yes	open
+4316	B	robot	Near-zero, motion-only	unavailable	yes	yes	open
+5007	B	axis		unavailable	yes	yes	open
+5008	B	axis		unavailable	yes	yes	open
+5009	B	axis	Per-axis scalar, larger than torque	unavailable	yes	yes	open
+5010	B	robot	Near-zero, motion-only	unavailable	yes	yes	open
+5012	B	axis		unavailable	yes	yes	open
+5014	B	axis		unavailable	yes	yes	open
+5015	B	axis		unavailable	yes	yes	open
+5016	B	axis		unavailable	yes	yes	open
+5017	B	axis		unavailable	yes	yes	open
+5018	B	axis	Per-axis scalar, larger than torque	unavailable	yes	yes	open
+5023	B	axis	Ratio-related quantity set	unavailable	yes	yes	open
+5024	B	axis	Ratio-related quantity set	unavailable	yes	yes	open
+5025	B	axis	Ratio-related quantity set	unavailable	yes	yes	open
+5026	B	axis	Ratio-related quantity set	unavailable	yes	yes	open
+6067	B	axis		unavailable	yes	yes	open
+6093	B	axis		unavailable	yes	yes	open
+6825	B	axis	Servo-activity or thermal-load estimate	unavailable	yes	yes	open
+7854	B	axis		unavailable	yes	yes	open
+8000	B	controller	Slow environmental measurement	unavailable	yes	yes	open
+8001	B	controller	Slow environmental measurement	unavailable	yes	yes	open
+8002	B	controller	Slow environmental measurement	unavailable	yes	yes	open
+8003	B	controller	Slow environmental measurement	unavailable	yes	yes	open
+8004	B	controller	Slow environmental measurement	unavailable	yes	yes	open
+8005	B	controller	Slow environmental measurement (duplicate pair)	unavailable	yes	yes	open
+8006	B	controller	Slow environmental measurement	unavailable	yes	yes	open
+8007	B	controller	Slow environmental measurement	unavailable	yes	yes	open
+8008	B	controller	Slow environmental measurement	unavailable	yes	yes	open
+8009	B	controller	Slow environmental measurement (duplicate pair)	unavailable	yes	yes	open
+8384	B	axis	Per-axis integer, 15 on the arm and 20 on the wrist	unavailable	yes	yes	open
+8699	B	axis		unavailable	yes	yes	open
+9315	B	axis		unavailable	yes	yes	open
+9476	B	axis	Per-axis scalar, larger than torque	unavailable	yes	yes	open
+9584	B	axis	Ratio-related quantity set	unavailable	yes	yes	open
+9834	B	axis		unavailable	yes	yes	open
+214	B	axis		unavailable	yes	yes	inert
+1186	B	axis		unavailable	yes	yes	inert
+1226	B	controller	Inert on this installation	unavailable	yes	yes	inert
+1227	B	controller	Inert on this installation	unavailable	yes	yes	inert
+1228	B	controller	Inert on this installation	unavailable	yes	yes	inert
+1229	B	controller	Inert on this installation	unavailable	yes	yes	inert
+1230	B	controller	Inert on this installation	unavailable	yes	yes	inert
+1231	B	controller	Inert on this installation	unavailable	yes	yes	inert
+1232	B	controller	Inert on this installation	unavailable	yes	yes	inert
+1233	B	controller	Inert on this installation	unavailable	yes	yes	inert
+1741	B	axis		unavailable	yes	yes	inert
+1835	B	axis		unavailable	yes	yes	inert
+2142	B	axis		unavailable	yes	yes	inert
+2634	B	axis		unavailable	yes	yes	inert
+2745	B	axis		unavailable	yes	yes	inert
+2995	B	axis		unavailable	yes	yes	inert
+3381	B	axis		unavailable	yes	yes	inert
+3452	B	axis		unavailable	yes	yes	inert
+3641	B	axis		unavailable	yes	yes	inert
+3989	B	axis		unavailable	yes	yes	inert
+5006	B	axis		unavailable	yes	yes	inert
+5046	B	axis		unavailable	yes	yes	inert
+5437	B	axis		unavailable	yes	yes	inert
+6110	B	axis		unavailable	yes	yes	inert
+6198	B	controller	Inert on this installation	unavailable	yes	yes	inert
+6511	B	axis		unavailable	yes	yes	inert
+6563	B	axis		unavailable	yes	yes	inert
+6784	B	axis		unavailable	yes	yes	inert
+7163	B	axis		unavailable	yes	yes	inert
+7194	B	controller	Inert on this installation	unavailable	yes	yes	inert
+7195	B	controller	Inert on this installation	unavailable	yes	yes	inert
+7196	B	controller	Inert on this installation	unavailable	yes	yes	inert
+7197	B	controller	Inert on this installation	unavailable	yes	yes	inert
+7198	B	controller	Inert on this installation	unavailable	yes	yes	inert
+7199	B	controller	Inert on this installation	unavailable	yes	yes	inert
+7374	B	axis		unavailable	yes	yes	inert
+7505	B	axis		unavailable	yes	yes	inert
+7705	B	axis		unavailable	yes	yes	inert
+7849	B	axis		unavailable	yes	yes	inert
+7896	B	axis		unavailable	yes	yes	inert
+8901	B	axis		unavailable	yes	yes	inert
+8902	B	axis		unavailable	yes	yes	inert
+8903	B	axis		unavailable	yes	yes	inert
+9000	B	axis		unavailable	yes	yes	inert
+9001	B	axis		unavailable	yes	yes	inert
+9002	B	axis		unavailable	yes	yes	inert
+9003	B	axis		unavailable	yes	yes	inert
+9482	B	axis		unavailable	yes	yes	inert
+9518	B	axis		unavailable	yes	yes	inert
+9546	B	axis		unavailable	yes	yes	inert
+9637	B	axis		unavailable	yes	yes	inert
+9674	B	axis		unavailable	yes	yes	inert
+9753	B	axis		unavailable	yes	yes	inert
+9902	B	controller	Inert on this installation	unavailable	yes	yes	inert
+9903	B	controller	Inert on this installation	unavailable	yes	yes	inert
+9904	B	controller	Inert on this installation	unavailable	yes	yes	inert
+9908	B	controller	Inert on this installation	unavailable	yes	yes	inert
+9909	B	controller	Inert on this installation	unavailable	yes	yes	inert
+9910	B	controller	Inert on this installation	unavailable	yes	yes	inert
+9911	B	controller	Inert on this installation	unavailable	yes	yes	inert
+9913	B	controller	Inert on this installation	unavailable	yes	yes	inert
+9914	B	controller	Inert on this installation	unavailable	yes	yes	inert
+3065	B	axis		unavailable	no		open
+5603	B	axis		unavailable	no		open
+8701	B	axis		unavailable	no		open
+8702	B	axis		unavailable	no		open
+8703	B	axis		unavailable	no		open
+8704	B	axis		unavailable	no		open
+8705	B	axis		unavailable	no		open
+8706	B	axis		unavailable	no		open
+8707	B	axis		unavailable	no		open
+8708	B	axis		unavailable	no		open
+8709	B	axis		unavailable	no		open
+8710	B	axis		unavailable	no		open
+8711	B	axis		unavailable	no		open
+8712	B	axis		unavailable	no		open
+8713	B	axis		unavailable	no		open
+8714	B	axis		unavailable	no		open
+8715	B	axis		unavailable	no		open
+8716	B	axis		unavailable	no		open
+8717	B	axis		unavailable	no		open
+8718	B	axis		unavailable	no		open
+8719	B	axis		unavailable	no		open
+8720	B	axis		unavailable	no		open
+8721	B	axis		unavailable	no		open
+8722	B	axis		unavailable	no		open
+8723	B	axis		unavailable	no		open
+8724	B	axis		unavailable	no		open
+8725	B	axis		unavailable	no		open
+8731	B	axis		unavailable	no		open
+201	D	unknown		unavailable			
+202	D	unknown		unavailable			
+203	D	unknown		unavailable			
+204	D	unknown		unavailable			
+205	D	unknown		unavailable			
+206	D	unknown		unavailable			
+207	D	unknown		unavailable			
+208	D	unknown		unavailable			
+209	D	unknown		unavailable			
+210	D	unknown		unavailable			
+211	D	unknown		unavailable			
+212	D	unknown		unavailable			
+213	D	unknown		unavailable			
+280	D	unknown		unavailable			
+378	D	unknown		unavailable			
+379	D	unknown		unavailable			
+380	D	unknown		unavailable			
+381	D	unknown		unavailable			
+382	D	unknown		unavailable			
+383	D	unknown		unavailable			
+384	D	unknown		unavailable			
+385	D	unknown		unavailable			
+401	D	unknown		unavailable			
+402	D	unknown		unavailable			
+403	D	unknown		unavailable			
+527	D	unknown		unavailable			
+528	D	unknown		unavailable			
+592	D	unknown		unavailable			
+593	D	unknown		unavailable			
+650	D	unknown		unavailable			
+651	D	unknown		unavailable			
+652	D	unknown		unavailable			
+653	D	unknown		unavailable			
+654	D	unknown		unavailable			
+655	D	unknown		unavailable			
+838	D	unknown		unavailable			
+1001	D	unknown		unavailable			
+1002	D	unknown		unavailable			
+1003	D	unknown		unavailable			
+1004	D	unknown		unavailable			
+1005	D	unknown		unavailable			
+1006	D	unknown		unavailable			
+1007	D	unknown		unavailable			
+1008	D	unknown		unavailable			
+1009	D	unknown		unavailable			
+1010	D	unknown		unavailable			
+1011	D	unknown		unavailable			
+1012	D	unknown		unavailable			
+1013	D	unknown		unavailable			
+1014	D	unknown		unavailable			
+1015	D	unknown		unavailable			
+1016	D	unknown		unavailable			
+1130	D	unknown		unavailable			
+1131	D	unknown		unavailable			
+1132	D	unknown		unavailable			
+1133	D	unknown		unavailable			
+1134	D	unknown		unavailable			
+1135	D	unknown		unavailable			
+1136	D	unknown		unavailable			
+1137	D	unknown		unavailable			
+1138	D	unknown		unavailable			
+1139	D	unknown		unavailable			
+1140	D	unknown		unavailable			
+1141	D	unknown		unavailable			
+1145	D	unknown		unavailable			
+1146	D	unknown		unavailable			
+1147	D	unknown		unavailable			
+1148	D	unknown		unavailable			
+1149	D	unknown		unavailable			
+1150	D	unknown		unavailable			
+1151	D	unknown		unavailable			
+1152	D	unknown		unavailable			
+1153	D	unknown		unavailable			
+1154	D	unknown		unavailable			
+1155	D	unknown		unavailable			
+1156	D	unknown		unavailable			
+1157	D	unknown		unavailable			
+1158	D	unknown		unavailable			
+1159	D	unknown		unavailable			
+1160	D	unknown		unavailable			
+1161	D	unknown		unavailable			
+1162	D	unknown		unavailable			
+1163	D	unknown		unavailable			
+1164	D	unknown		unavailable			
+1165	D	unknown		unavailable			
+1166	D	unknown		unavailable			
+1167	D	unknown		unavailable			
+1168	D	unknown		unavailable			
+1169	D	unknown		unavailable			
+1170	D	unknown		unavailable			
+1171	D	unknown		unavailable			
+1172	D	unknown		unavailable			
+1173	D	unknown		unavailable			
+1174	D	unknown		unavailable			
+1175	D	unknown		unavailable			
+1176	D	unknown		unavailable			
+1177	D	unknown		unavailable			
+1178	D	unknown		unavailable			
+1179	D	unknown		unavailable			
+1180	D	unknown		unavailable			
+1187	D	unknown		unavailable			
+1189	D	unknown		unavailable			
+1190	D	unknown		unavailable			
+1191	D	unknown		unavailable			
+1192	D	unknown		unavailable			
+1193	D	unknown		unavailable			
+1194	D	unknown		unavailable			
+1195	D	unknown		unavailable			
+1196	D	unknown		unavailable			
+1197	D	unknown		unavailable			
+1198	D	unknown		unavailable			
+1199	D	unknown		unavailable			
+1200	D	unknown		unavailable			
+1201	D	unknown		unavailable			
+1202	D	unknown		unavailable			
+1203	D	unknown		unavailable			
+1204	D	unknown		unavailable			
+1205	D	unknown		unavailable			
+1206	D	unknown		unavailable			
+1207	D	unknown		unavailable			
+1208	D	unknown		unavailable			
+1209	D	unknown		unavailable			
+1210	D	unknown		unavailable			
+1211	D	unknown		unavailable			
+1212	D	unknown		unavailable			
+1213	D	unknown		unavailable			
+1214	D	unknown		unavailable			
+1215	D	unknown		unavailable			
+1216	D	unknown		unavailable			
+1217	D	unknown		unavailable			
+1218	D	unknown		unavailable			
+1219	D	unknown		unavailable			
+1220	D	unknown		unavailable			
+1221	D	unknown		unavailable			
+1222	D	unknown		unavailable			
+1223	D	unknown		unavailable			
+1297	D	unknown		unavailable			
+1299	D	unknown		unavailable			
+1489	D	unknown		unavailable			
+1501	D	unknown		unavailable			
+1502	D	unknown		unavailable			
+1503	D	unknown		unavailable			
+1504	D	unknown		unavailable			
+1505	D	unknown		unavailable			
+1506	D	unknown		unavailable			
+1507	D	unknown		unavailable			
+1508	D	unknown		unavailable			
+1509	D	unknown		unavailable			
+1510	D	unknown		unavailable			
+1511	D	unknown		unavailable			
+1512	D	unknown		unavailable			
+1513	D	unknown		unavailable			
+1514	D	unknown		unavailable			
+1515	D	unknown		unavailable			
+1516	D	unknown		unavailable			
+1517	D	unknown		unavailable			
+1518	D	unknown		unavailable			
+1520	D	unknown		unavailable			
+1521	D	unknown		unavailable			
+1522	D	unknown		unavailable			
+1523	D	unknown		unavailable			
+1524	D	unknown		unavailable			
+1525	D	unknown		unavailable			
+1526	D	unknown		unavailable			
+1527	D	unknown		unavailable			
+1528	D	unknown		unavailable			
+1529	D	unknown		unavailable			
+1530	D	unknown		unavailable			
+1537	D	unknown		unavailable			
+1558	D	unknown		unavailable			
+1562	D	unknown		unavailable			
+1719	D	unknown		unavailable			
+1830	D	unknown		unavailable			
+1908	D	unknown		unavailable			
+1936	D	unknown		unavailable			
+2098	D	unknown		unavailable			
+2171	D	unknown		unavailable			
+2367	D	unknown		unavailable			
+2400	D	unknown		unavailable			
+2401	D	unknown		unavailable			
+2402	D	unknown		unavailable			
+2403	D	unknown		unavailable			
+2404	D	unknown		unavailable			
+2405	D	unknown		unavailable			
+2429	D	unknown		unavailable			
+2635	D	unknown		unavailable			
+2858	D	unknown		unavailable			
+2883	D	unknown		unavailable			
+2964	D	unknown		unavailable			
+3082	D	unknown		unavailable			
+3086	D	unknown		unavailable			
+3187	D	unknown		unavailable			
+3220	D	unknown		unavailable			
+3315	D	unknown		unavailable			
+3322	D	unknown		unavailable			
+3453	D	unknown		unavailable			
+3698	D	unknown		unavailable			
+3797	D	unknown		unavailable			
+3799	D	unknown		unavailable			
+3867	D	unknown		unavailable			
+3892	D	unknown		unavailable			
+4011	D	unknown		unavailable			
+4107	D	unknown		unavailable			
+4136	D	unknown		unavailable			
+4188	D	unknown		unavailable			
+4399	D	unknown		unavailable			
+4536	D	unknown		unavailable			
+4643	D	unknown		unavailable			
+4701	D	unknown		unavailable			
+4845	D	unknown		unavailable			
+4889	D	unknown		unavailable			
+4938	D	unknown		unavailable			
+5071	D	unknown		unavailable			
+5117	D	unknown		unavailable			
+5707	D	unknown		unavailable			
+5715	D	unknown		unavailable			
+5818	D	unknown		unavailable			
+5824	D	unknown		unavailable			
+5828	D	unknown		unavailable			
+5837	D	unknown		unavailable			
+5895	D	unknown		unavailable			
+5913	D	unknown		unavailable			
+5914	D	unknown		unavailable			
+6050	D	unknown		unavailable			
+6051	D	unknown		unavailable			
+6052	D	unknown		unavailable			
+6053	D	unknown		unavailable			
+6054	D	unknown		unavailable			
+6055	D	unknown		unavailable			
+6056	D	unknown		unavailable			
+6090	D	unknown		unavailable			
+6119	D	unknown		unavailable			
+6254	D	unknown		unavailable			
+6715	D	unknown		unavailable			
+6769	D	unknown		unavailable			
+6815	D	unknown		unavailable			
+6997	D	unknown		unavailable			
+7032	D	unknown		unavailable			
+7543	D	unknown		unavailable			
+7584	D	unknown		unavailable			
+7644	D	unknown		unavailable			
+7671	D	unknown		unavailable			
+7697	D	unknown		unavailable			
+7715	D	unknown		unavailable			
+7716	D	unknown		unavailable			
+7717	D	unknown		unavailable			
+7718	D	unknown		unavailable			
+7726	D	unknown		unavailable			
+7798	D	unknown		unavailable			
+7802	D	unknown		unavailable			
+8093	D	unknown		unavailable			
+8130	D	unknown		unavailable			
+8229	D	unknown		unavailable			
+8262	D	unknown		unavailable			
+8297	D	unknown		unavailable			
+8333	D	unknown		unavailable			
+8439	D	unknown		unavailable			
+8687	D	unknown		unavailable			
+8726	D	unknown		unavailable			
+8727	D	unknown		unavailable			
+8728	D	unknown		unavailable			
+8729	D	unknown		unavailable			
+8730	D	unknown		unavailable			
+8732	D	unknown		unavailable			
+8811	D	unknown		unavailable			
+8856	D	unknown		unavailable			
+9240	D	unknown		unavailable			
+9249	D	unknown		unavailable			
+9292	D	unknown		unavailable			
+9423	D	unknown		unavailable			
+9440	D	unknown		unavailable			
+9484	D	unknown		unavailable			
+9638	D	unknown		unavailable			
+9742	D	unknown		unavailable			
+9750	D	unknown		unavailable			
+9791	D	unknown		unavailable			
+9803	D	unknown		unavailable			
+9912	D	unknown		unavailable			
+9994	D	unknown		unavailable			
+10000	D	unknown		unavailable			
+10001	D	unknown		unavailable			
+10002	D	unknown		unavailable			
+10003	D	unknown		unavailable			
+10004	D	unknown		unavailable			
+10005	D	unknown		unavailable			
+10006	D	unknown		unavailable			
+10007	D	unknown		unavailable			
+10008	D	unknown		unavailable			
+10009	D	unknown		unavailable			
+10010	D	unknown		unavailable			
+10011	D	unknown		unavailable			
+10012	D	unknown		unavailable			
+10013	D	unknown		unavailable			
+10014	D	unknown		unavailable			
+10015	D	unknown		unavailable			
+10016	D	unknown		unavailable			
+10017	D	unknown		unavailable			
+10018	D	unknown		unavailable			
+10019	D	unknown		unavailable			
+10020	D	unknown		unavailable			
+10021	D	unknown		unavailable			
+10022	D	unknown		unavailable			
+10023	D	unknown		unavailable			
+10024	D	unknown		unavailable			
+10025	D	unknown		unavailable			
+10026	D	unknown		unavailable			
+10027	D	unknown		unavailable			
+10028	D	unknown		unavailable			
+10029	D	unknown		unavailable			
+10030	D	unknown		unavailable			
+10031	D	unknown		unavailable			
+10032	D	unknown		unavailable			
+10033	D	unknown		unavailable			
+10034	D	unknown		unavailable			
+10035	D	unknown		unavailable			
+10036	D	unknown		unavailable			
+10037	D	unknown		unavailable			
+10038	D	unknown		unavailable			
+10039	D	unknown		unavailable			
+10040	D	unknown		unavailable			
+10041	D	unknown		unavailable			
+10042	D	unknown		unavailable			
+10043	D	unknown		unavailable			
+10044	D	unknown		unavailable			
+10045	D	unknown		unavailable			
+10046	D	unknown		unavailable			
+10047	D	unknown		unavailable			
+10048	D	unknown		unavailable			
+10049	D	unknown		unavailable			
+10050	D	unknown		unavailable			
+10051	D	unknown		unavailable			
+10052	D	unknown		unavailable			
+10053	D	unknown		unavailable			
+10054	D	unknown		unavailable			
+10055	D	unknown		unavailable			
+10056	D	unknown		unavailable			
+10057	D	unknown		unavailable			
+10058	D	unknown		unavailable			
+10059	D	unknown		unavailable			
+10060	D	unknown		unavailable			
+10061	D	unknown		unavailable			
+10062	D	unknown		unavailable			
+10063	D	unknown		unavailable			
+10064	D	unknown		unavailable			
+10065	D	unknown		unavailable			
+10066	D	unknown		unavailable			
+10067	D	unknown		unavailable			
+10068	D	unknown		unavailable			
+10069	D	unknown		unavailable			
+10070	D	unknown		unavailable			
+10071	D	unknown		unavailable			
+10072	D	unknown		unavailable			
+10073	D	unknown		unavailable			
+10074	D	unknown		unavailable			
+10075	D	unknown		unavailable			
+10076	D	unknown		unavailable			
+10077	D	unknown		unavailable			
+10078	D	unknown		unavailable			
+10079	D	unknown		unavailable			
+10080	D	unknown		unavailable			
+10081	D	unknown		unavailable			
+10082	D	unknown		unavailable			
+10083	D	unknown		unavailable			
+10084	D	unknown		unavailable			
+10085	D	unknown		unavailable			
+10086	D	unknown		unavailable			
+10087	D	unknown		unavailable			
+10088	D	unknown		unavailable			
+10089	D	unknown		unavailable			
+10090	D	unknown		unavailable			
+10091	D	unknown		unavailable			
+10092	D	unknown		unavailable			
+10093	D	unknown		unavailable			
+10094	D	unknown		unavailable			
+10095	D	unknown		unavailable			
+10096	D	unknown		unavailable			
+10097	D	unknown		unavailable			
+10098	D	unknown		unavailable			
+10099	D	unknown		unavailable			
+10100	D	unknown		unavailable			
+10101	D	unknown		unavailable			
+10102	D	unknown		unavailable			
+10103	D	unknown		unavailable			
+10104	D	unknown		unavailable			
+10105	D	unknown		unavailable			
+10106	D	unknown		unavailable			
+10107	D	unknown		unavailable			
+10108	D	unknown		unavailable			
+10109	D	unknown		unavailable			
+10110	D	unknown		unavailable			
+10111	D	unknown		unavailable			
+10112	D	unknown		unavailable			
+10113	D	unknown		unavailable			
+10114	D	unknown		unavailable			
+10115	D	unknown		unavailable			
+10116	D	unknown		unavailable			
+10117	D	unknown		unavailable			
+10118	D	unknown		unavailable			
+10119	D	unknown		unavailable			
+10120	D	unknown		unavailable			
+10121	D	unknown		unavailable			
+10122	D	unknown		unavailable			
+10123	D	unknown		unavailable			
+10124	D	unknown		unavailable			
+10125	D	unknown		unavailable			
+10126	D	unknown		unavailable			
+10127	D	unknown		unavailable			
+10128	D	unknown		unavailable			
+10129	D	unknown		unavailable			
+10130	D	unknown		unavailable			
+10131	D	unknown		unavailable			
+10132	D	unknown		unavailable			
+10133	D	unknown		unavailable			
+10134	D	unknown		unavailable			
+10135	D	unknown		unavailable			
+10136	D	unknown		unavailable			
+10137	D	unknown		unavailable			
+10138	D	unknown		unavailable			
+10139	D	unknown		unavailable			
+10140	D	unknown		unavailable			
+10141	D	unknown		unavailable			
+10142	D	unknown		unavailable			
+10143	D	unknown		unavailable			
+10144	D	unknown		unavailable			
+10145	D	unknown		unavailable			
+10146	D	unknown		unavailable			
+10147	D	unknown		unavailable			
+10148	D	unknown		unavailable			
+10149	D	unknown		unavailable			
+10150	D	unknown		unavailable			
+10151	D	unknown		unavailable			
+10152	D	unknown		unavailable			
+10153	D	unknown		unavailable			
+10154	D	unknown		unavailable			
+10155	D	unknown		unavailable			
+10156	D	unknown		unavailable			
+10157	D	unknown		unavailable			
+10158	D	unknown		unavailable			
+10159	D	unknown		unavailable			
+10160	D	unknown		unavailable			
+10161	D	unknown		unavailable			
+10162	D	unknown		unavailable			
+10163	D	unknown		unavailable			
+10164	D	unknown		unavailable			
+10165	D	unknown		unavailable			
+10166	D	unknown		unavailable			
+10167	D	unknown		unavailable			
+10168	D	unknown		unavailable			
+10169	D	unknown		unavailable			
+10170	D	unknown		unavailable			
+10171	D	unknown		unavailable			
+10172	D	unknown		unavailable			
+10173	D	unknown		unavailable			
+10174	D	unknown		unavailable			
+10175	D	unknown		unavailable			
+10176	D	unknown		unavailable			
+10177	D	unknown		unavailable			
+10178	D	unknown		unavailable			
+10179	D	unknown		unavailable			
+10180	D	unknown		unavailable			
+10181	D	unknown		unavailable			
+10182	D	unknown		unavailable			
+10183	D	unknown		unavailable			
+10184	D	unknown		unavailable			
+10185	D	unknown		unavailable			
+10186	D	unknown		unavailable			
+10187	D	unknown		unavailable			
+10188	D	unknown		unavailable			
+10189	D	unknown		unavailable			
+10190	D	unknown		unavailable			
+10191	D	unknown		unavailable			
+10192	D	unknown		unavailable			
+10193	D	unknown		unavailable			
+10194	D	unknown		unavailable			
+10195	D	unknown		unavailable			
+10196	D	unknown		unavailable			
+10197	D	unknown		unavailable			
+10198	D	unknown		unavailable			
+10199	D	unknown		unavailable			
+10200	D	unknown		unavailable			
+10201	D	unknown		unavailable			
+10202	D	unknown		unavailable			
+10203	D	unknown		unavailable			
+10204	D	unknown		unavailable			
+10205	D	unknown		unavailable			
+10206	D	unknown		unavailable			
+10207	D	unknown		unavailable			
+10208	D	unknown		unavailable			
+10209	D	unknown		unavailable			
+10210	D	unknown		unavailable			
+10211	D	unknown		unavailable			
+10212	D	unknown		unavailable			
+10213	D	unknown		unavailable			
+10214	D	unknown		unavailable			
+10215	D	unknown		unavailable			
+10216	D	unknown		unavailable			
+10217	D	unknown		unavailable			
+10218	D	unknown		unavailable			
+10219	D	unknown		unavailable			
+10220	D	unknown		unavailable			
+10221	D	unknown		unavailable			
+10222	D	unknown		unavailable			
+10223	D	unknown		unavailable			
+10224	D	unknown		unavailable			
+10225	D	unknown		unavailable			
+10226	D	unknown		unavailable			
+10227	D	unknown		unavailable			
+10228	D	unknown		unavailable			
+10229	D	unknown		unavailable			
+10230	D	unknown		unavailable			
+10231	D	unknown		unavailable			
+10232	D	unknown		unavailable			
+10233	D	unknown		unavailable			
+10234	D	unknown		unavailable			
+10235	D	unknown		unavailable			
+10236	D	unknown		unavailable			
+10237	D	unknown		unavailable			
+10238	D	unknown		unavailable			
+10239	D	unknown		unavailable			
+10240	D	unknown		unavailable			
+10241	D	unknown		unavailable			
+10242	D	unknown		unavailable			
+10243	D	unknown		unavailable			
+10244	D	unknown		unavailable			
+10245	D	unknown		unavailable			
+10246	D	unknown		unavailable			
+10247	D	unknown		unavailable			
+10248	D	unknown		unavailable			
+10249	D	unknown		unavailable			
+10250	D	unknown		unavailable			
+10251	D	unknown		unavailable			
+10252	D	unknown		unavailable			
+10253	D	unknown		unavailable			
+10254	D	unknown		unavailable			
+10255	D	unknown		unavailable			
+10256	D	unknown		unavailable			
+10257	D	unknown		unavailable			
+10258	D	unknown		unavailable			
+10259	D	unknown		unavailable			
+10260	D	unknown		unavailable			
+10261	D	unknown		unavailable			
+10262	D	unknown		unavailable			
+10263	D	unknown		unavailable			
+10264	D	unknown		unavailable			
+10265	D	unknown		unavailable			
+10266	D	unknown		unavailable			
+10267	D	unknown		unavailable			
+10268	D	unknown		unavailable			
+10269	D	unknown		unavailable			
+10270	D	unknown		unavailable			
+10271	D	unknown		unavailable			
+10272	D	unknown		unavailable			
+10273	D	unknown		unavailable			
+10274	D	unknown		unavailable			
+10275	D	unknown		unavailable			
+10276	D	unknown		unavailable			
+10277	D	unknown		unavailable			
+10278	D	unknown		unavailable			
+10279	D	unknown		unavailable			
+10280	D	unknown		unavailable			
+10281	D	unknown		unavailable			
+10282	D	unknown		unavailable			
+10283	D	unknown		unavailable			
+10284	D	unknown		unavailable			
+10285	D	unknown		unavailable			
+10286	D	unknown		unavailable			
+10287	D	unknown		unavailable			
+10288	D	unknown		unavailable			
+10289	D	unknown		unavailable			
+10290	D	unknown		unavailable			
+10291	D	unknown		unavailable			
+10292	D	unknown		unavailable			
+10293	D	unknown		unavailable			
+10294	D	unknown		unavailable			
+10295	D	unknown		unavailable			
+10296	D	unknown		unavailable			
+10297	D	unknown		unavailable			
+10298	D	unknown		unavailable			
+10299	D	unknown		unavailable			
+11001	D	unknown		unavailable			
+11002	D	unknown		unavailable			
+11003	D	unknown		unavailable			
+11004	D	unknown		unavailable			
+11005	D	unknown		unavailable			
+11006	D	unknown		unavailable			
+11007	D	unknown		unavailable			
+11008	D	unknown		unavailable			
+11009	D	unknown		unavailable			
+11010	D	unknown		unavailable			
+11011	D	unknown		unavailable			
+11012	D	unknown		unavailable			
+11013	D	unknown		unavailable			
+11014	D	unknown		unavailable			
+11015	D	unknown		unavailable			
+11016	D	unknown		unavailable			
+11017	D	unknown		unavailable			
+11018	D	unknown		unavailable			
+11019	D	unknown		unavailable			
+11020	D	unknown		unavailable			
+11021	D	unknown		unavailable			
+11022	D	unknown		unavailable			
+11023	D	unknown		unavailable			
+11024	D	unknown		unavailable			
+11025	D	unknown		unavailable			
+11026	D	unknown		unavailable			
+11027	D	unknown		unavailable			
+11028	D	unknown		unavailable			
+11029	D	unknown		unavailable			
+11030	D	unknown		unavailable			
+11031	D	unknown		unavailable			
+11032	D	unknown		unavailable			
+11033	D	unknown		unavailable			
+11034	D	unknown		unavailable			
+11035	D	unknown		unavailable			
+11036	D	unknown		unavailable			
+11037	D	unknown		unavailable			
+11038	D	unknown		unavailable			
+11039	D	unknown		unavailable			
+11040	D	unknown		unavailable			
+11041	D	unknown		unavailable			
+11042	D	unknown		unavailable			
+11043	D	unknown		unavailable			
+11044	D	unknown		unavailable			
+11045	D	unknown		unavailable			
+11046	D	unknown		unavailable			
+11047	D	unknown		unavailable			
+11048	D	unknown		unavailable			
+11049	D	unknown		unavailable			
+11050	D	unknown		unavailable			
+11051	D	unknown		unavailable			
+11052	D	unknown		unavailable			
+11053	D	unknown		unavailable			
+11054	D	unknown		unavailable			
+11055	D	unknown		unavailable			
+11056	D	unknown		unavailable			
+11057	D	unknown		unavailable			
+11058	D	unknown		unavailable			
+11059	D	unknown		unavailable			
+11060	D	unknown		unavailable			
+11061	D	unknown		unavailable			
+11062	D	unknown		unavailable			
+11063	D	unknown		unavailable			
+11064	D	unknown		unavailable			
+11065	D	unknown		unavailable			
+11066	D	unknown		unavailable			
+11067	D	unknown		unavailable			
+11068	D	unknown		unavailable			
+11069	D	unknown		unavailable			
+11070	D	unknown		unavailable			
+11071	D	unknown		unavailable			
+11072	D	unknown		unavailable			
+11073	D	unknown		unavailable			
+11074	D	unknown		unavailable			
+11075	D	unknown		unavailable			
+11076	D	unknown		unavailable			
+11077	D	unknown		unavailable			
+11078	D	unknown		unavailable			
+11079	D	unknown		unavailable			
+11080	D	unknown		unavailable			
+11081	D	unknown		unavailable			
+11082	D	unknown		unavailable			
+11083	D	unknown		unavailable			
+11084	D	unknown		unavailable			
+11085	D	unknown		unavailable			
+11086	D	unknown		unavailable			
+11087	D	unknown		unavailable			
+11088	D	unknown		unavailable			
+11089	D	unknown		unavailable			
+11090	D	unknown		unavailable			
+11091	D	unknown		unavailable			
+11092	D	unknown		unavailable			
+11093	D	unknown		unavailable			
+11094	D	unknown		unavailable			
+11095	D	unknown		unavailable			
+11096	D	unknown		unavailable			
+11097	D	unknown		unavailable			
+11098	D	unknown		unavailable			
+11099	D	unknown		unavailable			
+11100	D	unknown		unavailable			
+11101	D	unknown		unavailable			
+11102	D	unknown		unavailable			
+11103	D	unknown		unavailable			
+11104	D	unknown		unavailable			
+11105	D	unknown		unavailable			
+11106	D	unknown		unavailable			
+11107	D	unknown		unavailable			
+11108	D	unknown		unavailable			
+11109	D	unknown		unavailable			
+11110	D	unknown		unavailable			
+11111	D	unknown		unavailable			
+11112	D	unknown		unavailable			
+11113	D	unknown		unavailable			
+11114	D	unknown		unavailable			
+11115	D	unknown		unavailable			
+11116	D	unknown		unavailable			
+11117	D	unknown		unavailable			
+11118	D	unknown		unavailable			
+11119	D	unknown		unavailable			
+11120	D	unknown		unavailable			
+11121	D	unknown		unavailable			
+11122	D	unknown		unavailable			
+11123	D	unknown		unavailable			
+11124	D	unknown		unavailable			
+11125	D	unknown		unavailable			
+11126	D	unknown		unavailable			
+11127	D	unknown		unavailable			
+11128	D	unknown		unavailable			
+11129	D	unknown		unavailable			
+11130	D	unknown		unavailable			
+11131	D	unknown		unavailable			
+11132	D	unknown		unavailable			
+11133	D	unknown		unavailable			
+11134	D	unknown		unavailable			
+11135	D	unknown		unavailable			
+11136	D	unknown		unavailable			
+11137	D	unknown		unavailable			
+11138	D	unknown		unavailable			
+11139	D	unknown		unavailable			
+11140	D	unknown		unavailable			
+11141	D	unknown		unavailable			
+11142	D	unknown		unavailable			
+11143	D	unknown		unavailable			
+11144	D	unknown		unavailable			
+11145	D	unknown		unavailable			
+11146	D	unknown		unavailable			
+11147	D	unknown		unavailable			
+11148	D	unknown		unavailable			
+11149	D	unknown		unavailable			
+11150	D	unknown		unavailable			
+11151	D	unknown		unavailable			
+11152	D	unknown		unavailable			
+11153	D	unknown		unavailable			
+11154	D	unknown		unavailable			
+11155	D	unknown		unavailable			
+11156	D	unknown		unavailable			
+11157	D	unknown		unavailable			
+11158	D	unknown		unavailable			
+11159	D	unknown		unavailable			
+11160	D	unknown		unavailable			
+11161	D	unknown		unavailable			
+11162	D	unknown		unavailable			
+11163	D	unknown		unavailable			
+11164	D	unknown		unavailable			
+11165	D	unknown		unavailable			
+11166	D	unknown		unavailable			
+11167	D	unknown		unavailable			
+11168	D	unknown		unavailable			
+11169	D	unknown		unavailable			
+11170	D	unknown		unavailable			
+11171	D	unknown		unavailable			
+11172	D	unknown		unavailable			
+11173	D	unknown		unavailable			
+11174	D	unknown		unavailable			
+11175	D	unknown		unavailable			
+11176	D	unknown		unavailable			
+11177	D	unknown		unavailable			
+11178	D	unknown		unavailable			
+11179	D	unknown		unavailable			
+11180	D	unknown		unavailable			
+11181	D	unknown		unavailable			
+11182	D	unknown		unavailable			
+11183	D	unknown		unavailable			
+11184	D	unknown		unavailable			
+11185	D	unknown		unavailable			
+11186	D	unknown		unavailable			
+11187	D	unknown		unavailable			
+11188	D	unknown		unavailable			
+11189	D	unknown		unavailable			
+11190	D	unknown		unavailable			
+11191	D	unknown		unavailable			
+11192	D	unknown		unavailable			
+11193	D	unknown		unavailable			
+11194	D	unknown		unavailable			
+11195	D	unknown		unavailable			
+11196	D	unknown		unavailable			
+11197	D	unknown		unavailable			
+11198	D	unknown		unavailable			
+11199	D	unknown		unavailable			
+11200	D	unknown		unavailable			
+11201	D	unknown		unavailable			
+11202	D	unknown		unavailable			
+11203	D	unknown		unavailable			
+11204	D	unknown		unavailable			
+11205	D	unknown		unavailable			
+11206	D	unknown		unavailable			
+11207	D	unknown		unavailable			
+11208	D	unknown		unavailable			
+11209	D	unknown		unavailable			
+11210	D	unknown		unavailable			
+11211	D	unknown		unavailable			
+11212	D	unknown		unavailable			
+11213	D	unknown		unavailable			
+11214	D	unknown		unavailable			
+11215	D	unknown		unavailable			
+11216	D	unknown		unavailable			
+11217	D	unknown		unavailable			
+11218	D	unknown		unavailable			
+11219	D	unknown		unavailable			
+11220	D	unknown		unavailable			
+11221	D	unknown		unavailable			
+11222	D	unknown		unavailable			
+11223	D	unknown		unavailable			
+11224	D	unknown		unavailable			
+11225	D	unknown		unavailable			
+11226	D	unknown		unavailable			
+11227	D	unknown		unavailable			
+11228	D	unknown		unavailable			
+11229	D	unknown		unavailable			
+11230	D	unknown		unavailable			
+11231	D	unknown		unavailable			
+11232	D	unknown		unavailable			
+11233	D	unknown		unavailable			
+11234	D	unknown		unavailable			
+11235	D	unknown		unavailable			
+11236	D	unknown		unavailable			
+11237	D	unknown		unavailable			
+11238	D	unknown		unavailable			
+11239	D	unknown		unavailable			
+11240	D	unknown		unavailable			
+11241	D	unknown		unavailable			
+11242	D	unknown		unavailable			
+11243	D	unknown		unavailable			
+11244	D	unknown		unavailable			
+11245	D	unknown		unavailable			
+11246	D	unknown		unavailable			
+11247	D	unknown		unavailable			
+11248	D	unknown		unavailable			
+11249	D	unknown		unavailable			
+11250	D	unknown		unavailable			
+11251	D	unknown		unavailable			
+11252	D	unknown		unavailable			
+11253	D	unknown		unavailable			
+11254	D	unknown		unavailable			
+11255	D	unknown		unavailable			
+11256	D	unknown		unavailable			
+11257	D	unknown		unavailable			
+11258	D	unknown		unavailable			
+11259	D	unknown		unavailable			
+11260	D	unknown		unavailable			
+11261	D	unknown		unavailable			
+11262	D	unknown		unavailable			
+11263	D	unknown		unavailable			
+11264	D	unknown		unavailable			
+11265	D	unknown		unavailable			
+11266	D	unknown		unavailable			
+11267	D	unknown		unavailable			
+11268	D	unknown		unavailable			
+11269	D	unknown		unavailable			
+11270	D	unknown		unavailable			
+11271	D	unknown		unavailable			
+11272	D	unknown		unavailable			
+11273	D	unknown		unavailable			
+11274	D	unknown		unavailable			
+11275	D	unknown		unavailable			
+11276	D	unknown		unavailable			
+11277	D	unknown		unavailable			
+11278	D	unknown		unavailable			
+11279	D	unknown		unavailable			
+11280	D	unknown		unavailable			
+11281	D	unknown		unavailable			
+11282	D	unknown		unavailable			
+11283	D	unknown		unavailable			
+11284	D	unknown		unavailable			
+11285	D	unknown		unavailable			
+11286	D	unknown		unavailable			
+11287	D	unknown		unavailable			
+11288	D	unknown		unavailable			
+11289	D	unknown		unavailable			
+11290	D	unknown		unavailable			
+11291	D	unknown		unavailable			
+11292	D	unknown		unavailable			
+11293	D	unknown		unavailable			
+11294	D	unknown		unavailable			
+11295	D	unknown		unavailable			
+11296	D	unknown		unavailable			
+11297	D	unknown		unavailable			
+11298	D	unknown		unavailable			
+11299	D	unknown		unavailable			
+11300	D	unknown		unavailable			
+11301	D	unknown		unavailable			
+11302	D	unknown		unavailable			
+11303	D	unknown		unavailable			
+11304	D	unknown		unavailable			
+11305	D	unknown		unavailable			
+11306	D	unknown		unavailable			
+11307	D	unknown		unavailable			
+11308	D	unknown		unavailable			
+11309	D	unknown		unavailable			
+11310	D	unknown		unavailable			
+11311	D	unknown		unavailable			
+11312	D	unknown		unavailable			
+11313	D	unknown		unavailable			
+11314	D	unknown		unavailable			
+11315	D	unknown		unavailable			
+11316	D	unknown		unavailable			
+11317	D	unknown		unavailable			
+11318	D	unknown		unavailable			
+11319	D	unknown		unavailable			
+11320	D	unknown		unavailable			
+11321	D	unknown		unavailable			
+11322	D	unknown		unavailable			
+11323	D	unknown		unavailable			
+11324	D	unknown		unavailable			
+11325	D	unknown		unavailable			
+11326	D	unknown		unavailable			
+11327	D	unknown		unavailable			
+11328	D	unknown		unavailable			
+11329	D	unknown		unavailable			
+11330	D	unknown		unavailable			
+11331	D	unknown		unavailable			
+11332	D	unknown		unavailable			
+11333	D	unknown		unavailable			
+11334	D	unknown		unavailable			
+11335	D	unknown		unavailable			
+11336	D	unknown		unavailable			
+11337	D	unknown		unavailable			
+11338	D	unknown		unavailable			
+11339	D	unknown		unavailable			
+11340	D	unknown		unavailable			
+11341	D	unknown		unavailable			
+11342	D	unknown		unavailable			
+11343	D	unknown		unavailable			
+11344	D	unknown		unavailable			
+11345	D	unknown		unavailable			
+11346	D	unknown		unavailable			
+11347	D	unknown		unavailable			
+11348	D	unknown		unavailable			
+11349	D	unknown		unavailable			
+11350	D	unknown		unavailable			
+11351	D	unknown		unavailable			
+11352	D	unknown		unavailable			
+11353	D	unknown		unavailable			
+11354	D	unknown		unavailable			
+11355	D	unknown		unavailable			
+11356	D	unknown		unavailable			
+11357	D	unknown		unavailable			
+11358	D	unknown		unavailable			
+11359	D	unknown		unavailable			
+11360	D	unknown		unavailable			
+11361	D	unknown		unavailable			
+11362	D	unknown		unavailable			
+11363	D	unknown		unavailable			
+11364	D	unknown		unavailable			
+11365	D	unknown		unavailable			
+11366	D	unknown		unavailable			
+11367	D	unknown		unavailable			
+11368	D	unknown		unavailable			
+11369	D	unknown		unavailable			
+11370	D	unknown		unavailable			
+11371	D	unknown		unavailable			
+11372	D	unknown		unavailable			
+11373	D	unknown		unavailable			
+11374	D	unknown		unavailable			
+11375	D	unknown		unavailable			
+11376	D	unknown		unavailable			
+11377	D	unknown		unavailable			
+11378	D	unknown		unavailable			
+11379	D	unknown		unavailable			
+11380	D	unknown		unavailable			
+11381	D	unknown		unavailable			
+11382	D	unknown		unavailable			
+11383	D	unknown		unavailable			
+11384	D	unknown		unavailable			
+11385	D	unknown		unavailable			
+11386	D	unknown		unavailable			
+11387	D	unknown		unavailable			
+11388	D	unknown		unavailable			
+11389	D	unknown		unavailable			
+11390	D	unknown		unavailable			
+11391	D	unknown		unavailable			
+11392	D	unknown		unavailable			
+11393	D	unknown		unavailable			
+11394	D	unknown		unavailable			
+11395	D	unknown		unavailable			
+11396	D	unknown		unavailable			
+11397	D	unknown		unavailable			
+11398	D	unknown		unavailable			
+11399	D	unknown		unavailable			
+11400	D	unknown		unavailable			
+11401	D	unknown		unavailable			
+11402	D	unknown		unavailable			
+11403	D	unknown		unavailable			
+11404	D	unknown		unavailable			
+11405	D	unknown		unavailable			
+11406	D	unknown		unavailable			
+11407	D	unknown		unavailable			
+11408	D	unknown		unavailable			
+11409	D	unknown		unavailable			
+11410	D	unknown		unavailable			
+11411	D	unknown		unavailable			
+11412	D	unknown		unavailable			
+11413	D	unknown		unavailable			
+11414	D	unknown		unavailable			
+11415	D	unknown		unavailable			
+11416	D	unknown		unavailable			
+11417	D	unknown		unavailable			
+11418	D	unknown		unavailable			
+11419	D	unknown		unavailable			
+11420	D	unknown		unavailable			
+11421	D	unknown		unavailable			
+11422	D	unknown		unavailable			
+11423	D	unknown		unavailable			
+11424	D	unknown		unavailable			
+11425	D	unknown		unavailable			
+11426	D	unknown		unavailable			
+11427	D	unknown		unavailable			
+11428	D	unknown		unavailable			
+11429	D	unknown		unavailable			
+11430	D	unknown		unavailable			
+11431	D	unknown		unavailable			
+11432	D	unknown		unavailable			
+11433	D	unknown		unavailable			
+11434	D	unknown		unavailable			
+11435	D	unknown		unavailable			
+11436	D	unknown		unavailable			
+11437	D	unknown		unavailable			
+11438	D	unknown		unavailable			
+11439	D	unknown		unavailable			
+11440	D	unknown		unavailable			
+11441	D	unknown		unavailable			
+11442	D	unknown		unavailable			
+11443	D	unknown		unavailable			
+11444	D	unknown		unavailable			
+11445	D	unknown		unavailable			
+11446	D	unknown		unavailable			
+11447	D	unknown		unavailable			
+11448	D	unknown		unavailable			
+11449	D	unknown		unavailable			
+11450	D	unknown		unavailable			
+11451	D	unknown		unavailable			
+11452	D	unknown		unavailable			
+11453	D	unknown		unavailable			
+11454	D	unknown		unavailable			
+11455	D	unknown		unavailable			
+11456	D	unknown		unavailable			
+11457	D	unknown		unavailable			
+11458	D	unknown		unavailable			
+11459	D	unknown		unavailable			
+11460	D	unknown		unavailable			
+11461	D	unknown		unavailable			
+11462	D	unknown		unavailable			
+11463	D	unknown		unavailable			
+11464	D	unknown		unavailable			
+11465	D	unknown		unavailable			
+11466	D	unknown		unavailable			
+11467	D	unknown		unavailable			
+11468	D	unknown		unavailable			
+11469	D	unknown		unavailable			
+11470	D	unknown		unavailable			
+11471	D	unknown		unavailable			
+11472	D	unknown		unavailable			
+11473	D	unknown		unavailable			
+11474	D	unknown		unavailable			
+11475	D	unknown		unavailable			
+11476	D	unknown		unavailable			
+11477	D	unknown		unavailable			
+11478	D	unknown		unavailable			
+11479	D	unknown		unavailable			
+11480	D	unknown		unavailable			
+11481	D	unknown		unavailable			
+11482	D	unknown		unavailable			
+11483	D	unknown		unavailable			
+11484	D	unknown		unavailable			
+11485	D	unknown		unavailable			
+11486	D	unknown		unavailable			
+11487	D	unknown		unavailable			
+11488	D	unknown		unavailable			
+11489	D	unknown		unavailable			
+11490	D	unknown		unavailable			
+11491	D	unknown		unavailable			
+11492	D	unknown		unavailable			
+11493	D	unknown		unavailable			
+11494	D	unknown		unavailable			
+11495	D	unknown		unavailable			
+11496	D	unknown		unavailable			
+11497	D	unknown		unavailable			
+11498	D	unknown		unavailable			
+11499	D	unknown		unavailable			
+11500	D	unknown		unavailable			
+11501	D	unknown		unavailable			
+11502	D	unknown		unavailable			
+11503	D	unknown		unavailable			
+11504	D	unknown		unavailable			
+11505	D	unknown		unavailable			
+11506	D	unknown		unavailable			
+11507	D	unknown		unavailable			
+11508	D	unknown		unavailable			
+11509	D	unknown		unavailable			
+11510	D	unknown		unavailable			
+11511	D	unknown		unavailable			
+11512	D	unknown		unavailable			
+11513	D	unknown		unavailable			
+11514	D	unknown		unavailable			
+11515	D	unknown		unavailable			
+11516	D	unknown		unavailable			
+11517	D	unknown		unavailable			
+11518	D	unknown		unavailable			
+11519	D	unknown		unavailable			
+11520	D	unknown		unavailable			
+11521	D	unknown		unavailable			
+11522	D	unknown		unavailable			
+11523	D	unknown		unavailable			
+11524	D	unknown		unavailable			
+11525	D	unknown		unavailable			
+11526	D	unknown		unavailable			
+11527	D	unknown		unavailable			
+11528	D	unknown		unavailable			
+11529	D	unknown		unavailable			
+11530	D	unknown		unavailable			
+11531	D	unknown		unavailable			
+11532	D	unknown		unavailable			
+11533	D	unknown		unavailable			
+11534	D	unknown		unavailable			
+11535	D	unknown		unavailable			
+11536	D	unknown		unavailable			
+11537	D	unknown		unavailable			
+11538	D	unknown		unavailable			
+11539	D	unknown		unavailable			
+11540	D	unknown		unavailable			
+11541	D	unknown		unavailable			
+11542	D	unknown		unavailable			
+11543	D	unknown		unavailable			
+11544	D	unknown		unavailable			
+11545	D	unknown		unavailable			
+11546	D	unknown		unavailable			
+11547	D	unknown		unavailable			
+11548	D	unknown		unavailable			
+11549	D	unknown		unavailable			
+11550	D	unknown		unavailable			
+11551	D	unknown		unavailable			
+11552	D	unknown		unavailable			
+11553	D	unknown		unavailable			
+11554	D	unknown		unavailable			
+11555	D	unknown		unavailable			
+11556	D	unknown		unavailable			
+11557	D	unknown		unavailable			
+11558	D	unknown		unavailable			
+11559	D	unknown		unavailable			
+11560	D	unknown		unavailable			
+11561	D	unknown		unavailable			
+11562	D	unknown		unavailable			
+11563	D	unknown		unavailable			
+11564	D	unknown		unavailable			
+11565	D	unknown		unavailable			
+11566	D	unknown		unavailable			
+11567	D	unknown		unavailable			
+11568	D	unknown		unavailable			
+11569	D	unknown		unavailable			
+11570	D	unknown		unavailable			
+11571	D	unknown		unavailable			
+11572	D	unknown		unavailable			
+11573	D	unknown		unavailable			
+11574	D	unknown		unavailable			
+11575	D	unknown		unavailable			
+11576	D	unknown		unavailable			
+11577	D	unknown		unavailable			
+11578	D	unknown		unavailable			
+11579	D	unknown		unavailable			
+11580	D	unknown		unavailable			
+11581	D	unknown		unavailable			
+11582	D	unknown		unavailable			
+11583	D	unknown		unavailable			
+11584	D	unknown		unavailable			
+11585	D	unknown		unavailable			
+11586	D	unknown		unavailable			
+11587	D	unknown		unavailable			
+11588	D	unknown		unavailable			
+11589	D	unknown		unavailable			
+11590	D	unknown		unavailable			
+11591	D	unknown		unavailable			
+11592	D	unknown		unavailable			
+11593	D	unknown		unavailable			
+11594	D	unknown		unavailable			
+11595	D	unknown		unavailable			
+11596	D	unknown		unavailable			
+11597	D	unknown		unavailable			
+11598	D	unknown		unavailable			
+11599	D	unknown		unavailable			
+11605	D	unknown		unavailable			
+11606	D	unknown		unavailable			
+11607	D	unknown		unavailable			
+11608	D	unknown		unavailable			
+11633	D	unknown		unavailable			
+11634	D	unknown		unavailable			
+11635	D	unknown		unavailable			
+11636	D	unknown		unavailable			
+11637	D	unknown		unavailable			
+11638	D	unknown		unavailable			
+11639	D	unknown		unavailable			
+11640	D	unknown		unavailable			
+11641	D	unknown		unavailable			
+11642	D	unknown		unavailable			
+11643	D	unknown		unavailable			
+11644	D	unknown		unavailable			
+11645	D	unknown		unavailable			
+11646	D	unknown		unavailable			
+11647	D	unknown		unavailable			
+11648	D	unknown		unavailable			
+11649	D	unknown		unavailable			
+11650	D	unknown		unavailable			
+11651	D	unknown		unavailable			
+11652	D	unknown		unavailable			
+11653	D	unknown		unavailable			
+11654	D	unknown		unavailable			
+11655	D	unknown		unavailable			
+11656	D	unknown		unavailable			
+11657	D	unknown		unavailable			
+11658	D	unknown		unavailable			
+11659	D	unknown		unavailable			
+11660	D	unknown		unavailable			
+11661	D	unknown		unavailable			
+11662	D	unknown		unavailable			
+11663	D	unknown		unavailable			
+11664	D	unknown		unavailable			
+11665	D	unknown		unavailable			
+11666	D	unknown		unavailable			
+11667	D	unknown		unavailable			
+11668	D	unknown		unavailable			
+11669	D	unknown		unavailable			
+11670	D	unknown		unavailable			
+11671	D	unknown		unavailable			
+11672	D	unknown		unavailable			
+11673	D	unknown		unavailable			
+11674	D	unknown		unavailable			
+11675	D	unknown		unavailable			
+11676	D	unknown		unavailable			
+11677	D	unknown		unavailable			
+11678	D	unknown		unavailable			
+11679	D	unknown		unavailable			
+11680	D	unknown		unavailable			
+11681	D	unknown		unavailable			
+11682	D	unknown		unavailable			
+11683	D	unknown		unavailable			
+11684	D	unknown		unavailable			
+11685	D	unknown		unavailable			
+11686	D	unknown		unavailable			
+11687	D	unknown		unavailable			
+11688	D	unknown		unavailable			
+11689	D	unknown		unavailable			
+11690	D	unknown		unavailable			
+11691	D	unknown		unavailable			
+11692	D	unknown		unavailable			
+11693	D	unknown		unavailable			
+11694	D	unknown		unavailable			
+11695	D	unknown		unavailable			
+11696	D	unknown		unavailable			
+11697	D	unknown		unavailable			
+11698	D	unknown		unavailable			
+11699	D	unknown		unavailable			
+11700	D	unknown		unavailable			
+11701	D	unknown		unavailable			
+11702	D	unknown		unavailable			
+11703	D	unknown		unavailable			
+11704	D	unknown		unavailable			
+11705	D	unknown		unavailable			
+11706	D	unknown		unavailable			
+11707	D	unknown		unavailable			
+11708	D	unknown		unavailable			
+11709	D	unknown		unavailable			
+11710	D	unknown		unavailable			
+11711	D	unknown		unavailable			
+11712	D	unknown		unavailable			
+11713	D	unknown		unavailable			
+11714	D	unknown		unavailable			
+11715	D	unknown		unavailable			
+11716	D	unknown		unavailable			
+11717	D	unknown		unavailable			
+11718	D	unknown		unavailable			
+11719	D	unknown		unavailable			
+11720	D	unknown		unavailable			
+11721	D	unknown		unavailable			
+11722	D	unknown		unavailable			
+11723	D	unknown		unavailable			
+11724	D	unknown		unavailable			
+11725	D	unknown		unavailable			
+11726	D	unknown		unavailable			
+11727	D	unknown		unavailable			
+11728	D	unknown		unavailable			
+11729	D	unknown		unavailable			
+11730	D	unknown		unavailable			
+11731	D	unknown		unavailable			
+11732	D	unknown		unavailable			
+11733	D	unknown		unavailable			
+11734	D	unknown		unavailable			
+11735	D	unknown		unavailable			
+11736	D	unknown		unavailable			
+11737	D	unknown		unavailable			
+11738	D	unknown		unavailable			
+11739	D	unknown		unavailable			
+11740	D	unknown		unavailable			
+11741	D	unknown		unavailable			
+11742	D	unknown		unavailable			
+11743	D	unknown		unavailable			
+11744	D	unknown		unavailable			
+11745	D	unknown		unavailable			
+11746	D	unknown		unavailable			
+11747	D	unknown		unavailable			
+11748	D	unknown		unavailable			
+11749	D	unknown		unavailable			
+11750	D	unknown		unavailable			
+11751	D	unknown		unavailable			
+11752	D	unknown		unavailable			
+11753	D	unknown		unavailable			
+11754	D	unknown		unavailable			
+11755	D	unknown		unavailable			
+11756	D	unknown		unavailable			
+11757	D	unknown		unavailable			
+11758	D	unknown		unavailable			
+11759	D	unknown		unavailable			
+11760	D	unknown		unavailable			
+11761	D	unknown		unavailable			
+11762	D	unknown		unavailable			
+11763	D	unknown		unavailable			
+11764	D	unknown		unavailable			
+11765	D	unknown		unavailable			
+11766	D	unknown		unavailable			
+11767	D	unknown		unavailable			
+11768	D	unknown		unavailable			
+11769	D	unknown		unavailable			
+11770	D	unknown		unavailable			
+11771	D	unknown		unavailable			
+11772	D	unknown		unavailable			
+11773	D	unknown		unavailable			
+11774	D	unknown		unavailable			
+11775	D	unknown		unavailable			
+11776	D	unknown		unavailable			
+11777	D	unknown		unavailable			
+11778	D	unknown		unavailable			
+11779	D	unknown		unavailable			
+11780	D	unknown		unavailable			
+11781	D	unknown		unavailable			
+11782	D	unknown		unavailable			
+11783	D	unknown		unavailable			
+11784	D	unknown		unavailable			
+11785	D	unknown		unavailable			
+11786	D	unknown		unavailable			
+11787	D	unknown		unavailable			
+11788	D	unknown		unavailable			
+11789	D	unknown		unavailable			
+11790	D	unknown		unavailable			
+11791	D	unknown		unavailable			
+11792	D	unknown		unavailable			
+11793	D	unknown		unavailable			
+11794	D	unknown		unavailable			
+11795	D	unknown		unavailable			
+11796	D	unknown		unavailable			
+11797	D	unknown		unavailable			
+11798	D	unknown		unavailable			
+11799	D	unknown		unavailable			
+11800	D	unknown		unavailable			
+11801	D	unknown		unavailable			
+11802	D	unknown		unavailable			
+11803	D	unknown		unavailable			
+11804	D	unknown		unavailable			
+11805	D	unknown		unavailable			
+11806	D	unknown		unavailable			
+11807	D	unknown		unavailable			
+11808	D	unknown		unavailable			
+11809	D	unknown		unavailable			
+11810	D	unknown		unavailable			
+11811	D	unknown		unavailable			
+11812	D	unknown		unavailable			
+11813	D	unknown		unavailable			
+11814	D	unknown		unavailable			
+11815	D	unknown		unavailable			
+11816	D	unknown		unavailable			
+11817	D	unknown		unavailable			
+11818	D	unknown		unavailable			
+11819	D	unknown		unavailable			
+11820	D	unknown		unavailable			
+11821	D	unknown		unavailable			
+11822	D	unknown		unavailable			
+11823	D	unknown		unavailable			
+11824	D	unknown		unavailable			
+11825	D	unknown		unavailable			
+11826	D	unknown		unavailable			
+11827	D	unknown		unavailable			
+11828	D	unknown		unavailable			
+11829	D	unknown		unavailable			
+11830	D	unknown		unavailable			
+11831	D	unknown		unavailable			
+11832	D	unknown		unavailable			
+11833	D	unknown		unavailable			
+11834	D	unknown		unavailable			
+11835	D	unknown		unavailable			
+11836	D	unknown		unavailable			
+11837	D	unknown		unavailable			
+11838	D	unknown		unavailable			
+11839	D	unknown		unavailable			
+11840	D	unknown		unavailable			
+11841	D	unknown		unavailable			
+11842	D	unknown		unavailable			
+11843	D	unknown		unavailable			
+11844	D	unknown		unavailable			
+11845	D	unknown		unavailable			
+11846	D	unknown		unavailable			
+11847	D	unknown		unavailable			
+11848	D	unknown		unavailable			
+11849	D	unknown		unavailable			
+11850	D	unknown		unavailable			
+11851	D	unknown		unavailable			
+11852	D	unknown		unavailable			
+11853	D	unknown		unavailable			
+11854	D	unknown		unavailable			
+11855	D	unknown		unavailable			
+11856	D	unknown		unavailable			
+11857	D	unknown		unavailable			
+11858	D	unknown		unavailable			
+11859	D	unknown		unavailable			
+11860	D	unknown		unavailable			
+11861	D	unknown		unavailable			
+11862	D	unknown		unavailable			
+11863	D	unknown		unavailable			
+11864	D	unknown		unavailable			
+11865	D	unknown		unavailable			
+11866	D	unknown		unavailable			
+11867	D	unknown		unavailable			
+11868	D	unknown		unavailable			
+11869	D	unknown		unavailable			
+11870	D	unknown		unavailable			
+11871	D	unknown		unavailable			
+11872	D	unknown		unavailable			
+11873	D	unknown		unavailable			
+11874	D	unknown		unavailable			
+11875	D	unknown		unavailable			
+11876	D	unknown		unavailable			
+11877	D	unknown		unavailable			
+11878	D	unknown		unavailable			
+11879	D	unknown		unavailable			
+11880	D	unknown		unavailable			
+11881	D	unknown		unavailable			
+11882	D	unknown		unavailable			
+11883	D	unknown		unavailable			
+11884	D	unknown		unavailable			
+11885	D	unknown		unavailable			
+11886	D	unknown		unavailable			
+11887	D	unknown		unavailable			
+11888	D	unknown		unavailable			
+11889	D	unknown		unavailable			
+11890	D	unknown		unavailable			
+11891	D	unknown		unavailable			
+11892	D	unknown		unavailable			
+11893	D	unknown		unavailable			
+11894	D	unknown		unavailable			
+11895	D	unknown		unavailable			
+11896	D	unknown		unavailable			
+11897	D	unknown		unavailable			
+11898	D	unknown		unavailable			
+11899	D	unknown		unavailable			
+11900	D	unknown		unavailable			
+11901	D	unknown		unavailable			
+11902	D	unknown		unavailable			
+11903	D	unknown		unavailable			
+11904	D	unknown		unavailable			
+11905	D	unknown		unavailable			
+11906	D	unknown		unavailable			
+11907	D	unknown		unavailable			
+11908	D	unknown		unavailable			
+11909	D	unknown		unavailable			
+11910	D	unknown		unavailable			
+11911	D	unknown		unavailable			
+11912	D	unknown		unavailable			
+11913	D	unknown		unavailable			
+11914	D	unknown		unavailable			
+11915	D	unknown		unavailable			
+11916	D	unknown		unavailable			
+11917	D	unknown		unavailable			
+11918	D	unknown		unavailable			
+11919	D	unknown		unavailable			
+11920	D	unknown		unavailable			
+11921	D	unknown		unavailable			
+11922	D	unknown		unavailable			
+11923	D	unknown		unavailable			
+11924	D	unknown		unavailable			
+11925	D	unknown		unavailable			
+11926	D	unknown		unavailable			
+11927	D	unknown		unavailable			
+11928	D	unknown		unavailable			
+11929	D	unknown		unavailable			
+11930	D	unknown		unavailable			
+11931	D	unknown		unavailable			
+11932	D	unknown		unavailable			
+11933	D	unknown		unavailable			
+11934	D	unknown		unavailable			
+11935	D	unknown		unavailable			
+11936	D	unknown		unavailable			
+11937	D	unknown		unavailable			
+11938	D	unknown		unavailable			
+11939	D	unknown		unavailable			
+11940	D	unknown		unavailable			
+11941	D	unknown		unavailable			
+11942	D	unknown		unavailable			
+11943	D	unknown		unavailable			
+11944	D	unknown		unavailable			
+11945	D	unknown		unavailable			
+11946	D	unknown		unavailable			
+11947	D	unknown		unavailable			
+11948	D	unknown		unavailable			
+11949	D	unknown		unavailable			
+11950	D	unknown		unavailable			
+11951	D	unknown		unavailable			
+11952	D	unknown		unavailable			
+11953	D	unknown		unavailable			
+11954	D	unknown		unavailable			
+11955	D	unknown		unavailable			
+11956	D	unknown		unavailable			
+11957	D	unknown		unavailable			
+11958	D	unknown		unavailable			
+11959	D	unknown		unavailable			
+11960	D	unknown		unavailable			
+11961	D	unknown		unavailable			
+11962	D	unknown		unavailable			
+11963	D	unknown		unavailable			
+11964	D	unknown		unavailable			
+11965	D	unknown		unavailable			
+11966	D	unknown		unavailable			
+11967	D	unknown		unavailable			
+11968	D	unknown		unavailable			
+11969	D	unknown		unavailable			
+11970	D	unknown		unavailable			
+11971	D	unknown		unavailable			
+11972	D	unknown		unavailable			
+11973	D	unknown		unavailable			
+11974	D	unknown		unavailable			
+11975	D	unknown		unavailable			
+11976	D	unknown		unavailable			
+11977	D	unknown		unavailable			
+11978	D	unknown		unavailable			
+11979	D	unknown		unavailable			
+11980	D	unknown		unavailable			
+11981	D	unknown		unavailable			
+11982	D	unknown		unavailable			
+11983	D	unknown		unavailable			
+11984	D	unknown		unavailable			
+11985	D	unknown		unavailable			
+11986	D	unknown		unavailable			
+11987	D	unknown		unavailable			
+11988	D	unknown		unavailable			
+11989	D	unknown		unavailable			
+11990	D	unknown		unavailable			
+11991	D	unknown		unavailable			
+11992	D	unknown		unavailable			
+11993	D	unknown		unavailable			
+11994	D	unknown		unavailable			
+11995	D	unknown		unavailable			
+11996	D	unknown		unavailable			
+11997	D	unknown		unavailable			
+11998	D	unknown		unavailable			
+11999	D	unknown		unavailable			
+16000	D	unknown		unavailable			
+16001	D	unknown		unavailable			
+16002	D	unknown		unavailable			
+16003	D	unknown		unavailable			
+16004	D	unknown		unavailable			
+16005	D	unknown		unavailable			
+16006	D	unknown		unavailable			
+16007	D	unknown		unavailable			
+16008	D	unknown		unavailable			
+16009	D	unknown		unavailable			

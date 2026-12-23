@@ -12,10 +12,12 @@ name = "spy_core"
 
 [features]
 fake = []
+rws2 = ["dep:native-tls"]
 
 [dependencies]
 serde.workspace = true
 serde_json.workspace = true
+native-tls = { version = "0.2", optional = true }
 
 [target.'cfg(windows)'.dependencies]
 windows-sys = { version = "0.61", features = [

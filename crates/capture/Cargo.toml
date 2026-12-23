@@ -1,0 +1,28 @@
+[package]
+name = "signal-spy-capture"
+description = "OmniCore capture for ABB Signal Spy: reads an OmniCore controller's details and test signals into one file"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "signal-spy-capture"
+path = "src/main.rs"
+
+[dependencies]
+signal-spy-core = { path = "../core", features = ["rws2"] }
+serde.workspace = true
+serde_json.workspace = true
+eframe = { version = "0.36", default-features = false, features = ["accesskit", "default_fonts", "glow", "wgpu_no_default_features"] }
+wgpu = { version = "30", default-features = false, features = ["dx12", "wgsl", "std", "parking_lot"] }
+miniz_oxide = "0.8"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_UI_Shell", "Win32_System_Com", "Win32_System_Console", "Win32_System_Power", "Win32_Storage_FileSystem", "Win32_System_Threading", "Win32_Security", "Win32_UI_WindowsAndMessaging", "Win32_System_SystemInformation", "Wdk_System_SystemServices"] }
+
+[dev-dependencies]
+signal-spy-core = { path = "../core", features = ["fake", "rws2"] }
+egui_kittest = { version = "0.36", features = ["eframe", "wgpu"] }
+png = "0.18"

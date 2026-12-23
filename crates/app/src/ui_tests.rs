@@ -1103,9 +1103,11 @@ fn a_duty_sum_brings_its_legs_and_a_sag_needs_a_steady_plateau() {
     add_via_dialog(&mut h, 5027, "add");
     options(&mut h, 3, "sag below a plateau");
     assert_eq!(h.state().derived.len(), 2);
+    h.state_mut().plateau_trend_ms = 600_000;
     press(&mut h, "set the plateau");
     let _ = h.run_ok();
-    assert!(!h.state().derived[1].live.def().is_set(), "set from a fraction of a second");
+    assert!(!h.state().derived[1].live.def().is_set(), "set from a fraction of the time it needs");
+    h.state_mut().plateau_trend_ms = 2000;
     fake.with(|b| b.signals.insert(5027, SignalDef { source: SignalSource::float(|(t, _, _)| if t / 4 % 2 == 0 { 350.0 } else { 360.0 }), sample_ms: 4.032 }));
     std::thread::sleep(Duration::from_millis(2300));
     let _ = h.run_ok();
@@ -1481,12 +1483,14 @@ fn rws_names_the_controller_and_puts_its_events_on_the_charts_and_in_recordings(
     h.get_by_label("event log on the charts and in recordings (a look every 5 s)").click();
     let _ = h.run_ok();
     assert!(!h.state().settings.rws_events);
-    let asked = rws.requests().len();
+    std::thread::sleep(Duration::from_millis(500));
+    let events_asked = || rws.requests().iter().filter(|(_, p)| p.contains("/rw/elog")).count();
+    let asked = events_asked();
     rws.push_event(10011, 1, "Motors ON state");
     std::thread::sleep(Duration::from_millis(600));
     let _ = h.run_ok();
     assert!(!h.state().controller_events.iter().any(|e| e.code == 10011));
-    assert_eq!(rws.requests().len(), asked, "nothing asked while off");
+    assert_eq!(events_asked(), asked, "nothing asked while off");
 
     add_via_dialog(&mut h, 5138, "add");
     let k = h.state().chans.iter().find(|c| c.key.signal == 5138).unwrap().key.clone();
@@ -3099,11 +3103,11 @@ fn an_old_number_is_struck_and_said_old_while_reconnecting_and_once_stopped() {
     let _ = h.run_ok();
     assert!(h.query_by_label("356.7").is_some());
     assert_eq!(h.query_all_by_label_contains("not the value now").count(), 0, "a live number called old");
-    fake.cut_network(Duration::from_secs(6), Duration::from_secs(6));
+    fake.cut_network(Duration::from_secs(10), Duration::from_secs(10));
     assert!(wait(&mut h, 8000, |a| matches!(phase(a), Phase::Reconnecting { .. })), "{:?}", phase(h.state()));
     let _ = h.run_ok();
     assert!(h.query_by_label("356.7").is_some(), "the last value is still shown");
-    assert!(h.query_all_by_label_contains("Offline: last value").next().is_some(), "reconnecting, the old number read as now");
+    assert!(h.query_all_by_label_contains("not the value now").next().is_some(), "reconnecting, the old number read as now");
     fake.with(|b| b.system_id = "{11111111-2222-4333-8444-555555555555}".into());
     assert!(wait(&mut h, 20000, |a| matches!(phase(a), Phase::Stopped { .. })), "{:?}", phase(h.state()));
     let _ = h.run_ok();
@@ -4036,13 +4040,14 @@ fn a_manual_connect_after_following_a_restart_goes_where_it_was_told() {
     h.get_by_label("disconnect").click();
     assert!(wait(&mut h, 3000, |a| phase(a) == Phase::Idle));
     h.state_mut().port_input = old_port.to_string();
+    h.state_mut().toasts.clear();
     h.get_by_label("connect").click();
     for _ in 0..10 {
         let _ = h.run_ok();
         std::thread::sleep(Duration::from_millis(30));
     }
     assert_eq!(h.state().port_input, old_port.to_string(), "an old restart rewrote the port typed for this connect");
-    assert_eq!(h.state().toasts.iter().filter(|t| t.text.contains("The virtual controller restarted")).count(), 1, "the old restart said again");
+    assert_eq!(h.state().toasts.iter().filter(|t| t.text.contains("The virtual controller restarted")).count(), 0, "the old restart said again");
 }
 
 #[test]

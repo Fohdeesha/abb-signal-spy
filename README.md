@@ -4,7 +4,7 @@ Windows application for seeing what an ABB IRC5 based robot system is really doi
 controller streams over RobAPI InfoStream (motor currents and torques, DC-link voltage, resolver angles,
 joint speeds and a few hundred more), charts them live and records them. UI optimized for in-field use on shitty laptop screens.
 
-Currently working fully with IRC5 / RW6 based cells. Works on the Service, LAN, or WAN ports of the controller. Can be made to work on RW7 / OmniCore, but I'd need someone with access to one to gather some data for me (Virtual RW7 controllers are not enough).
+Currently working fully with IRC5 / RW6 based cells. Works on the Service, LAN, or WAN ports of the controller. Can be made to work on RW7 / OmniCore, but I'd need someone with access to one to gather some data for me (Virtual RW7 controllers are not enough). [Got one?](#got-an-omnicore)
 
 It only ever reads. No motion, no RAPID, no config or I/O writes, no controller mastership grant required. To read, it sets up test-signal streams on the controller, just like TuneMaster does; a signal number the controller doesn't have leaves one entry in its event log, and **controller > reset InfoStream...** clears every program's streams (it asks first, and you should only need it after something crashed).
 
@@ -62,9 +62,19 @@ Settings, your notes on signals and the log live in `%LOCALAPPDATA%\ABB Signal S
 The built-in signal list was measured on an IRB 2600 with RobotWare 6.16. Other robots or versions may
 number things differently, but the identified signals should be correct - the unidentified signals are most likely model specific things, or OmniCore/RW7 specific.
 
+## Got an OmniCore?
+
+You can get it supported: grab `omnicore-capture` from [Releases](../../releases), run it once, and send me the zip it makes. [Open an issue](../../issues) and I'll tell you where to send it; don't post it publicly, it has your controller's name and serial numbers in it.
+
+1. Plug into the controller's service port (MGMT), where its address is always 192.168.125.1. Other ports only work if Robot Web Services is switched on for them in the controller's Firewall Manager.
+2. Close TuneMaster and RobotStudio, and let the robot stand still. Don't do this in the middle of production.
+3. Hit **start**. It takes 10 to 20 minutes, and near the end it asks you to move the robot for up to three.
+
+It only reads, same as Signal Spy: no motion, no RAPID, no config or I/O writes, no mastership. It never takes the password or your robot programs along. What it can leave behind: up to 100 short notes in the event log (it saves you a copy of the log first), and one of the controller's few places for signal-reading programs, which comes back at the next restart.
+
 ## Build it
 
-Rust 1.95 or newer with MSVC: `cargo build --release -p abb-signal-spy`.
+Rust 1.95 or newer with MSVC: `cargo build --release -p abb-signal-spy` (and `-p signal-spy-capture` for the OmniCore one).
 
 ## License
 
