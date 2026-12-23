@@ -3,6 +3,7 @@ use super::*;
 pub(super) const COMMON: u32 = 0;
 const INTERNAL: u32 = 10;
 const ERROR: &str = "3";
+const SYSTEM_FAILURE_CODE: &str = "10014";
 const LAST_DOMAIN: u32 = 17;
 const PAGE: u32 = 50;
 const GLANCE: u32 = 10;
@@ -47,7 +48,10 @@ impl LogEntry {
         })
     }
     fn is_error(&self) -> bool {
-        self.kind == ERROR
+        self.kind == ERROR || self.is_system_failure()
+    }
+    fn is_system_failure(&self) -> bool {
+        self.code == SYSTEM_FAILURE_CODE
     }
 }
 
@@ -123,6 +127,9 @@ impl Run {
         }
         for e in self.new_errors() {
             self.note_error(&e);
+            if e.is_system_failure() {
+                return;
+            }
             if e.about_test_signals() {
                 self.together = (self.together / 2).max(FEWEST_TOGETHER);
                 self.line(&format!("fewer signals at once from here: {}", self.together));
@@ -146,6 +153,9 @@ impl Run {
         let text = format!("the controller logged {} \"{}\" {}", e.code, e.title, e.args).trim_end().to_string();
         self.line(&text);
         self.report.controller_errors_seen.push(format!("{} {}", e.time, text));
+        if e.is_system_failure() {
+            self.halt = Some("stopped here: the controller went into system failure".into());
+        }
     }
 
     pub(super) fn event_log(&mut self) -> (StepState, String) {

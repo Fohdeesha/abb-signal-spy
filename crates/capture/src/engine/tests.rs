@@ -740,3 +740,34 @@ fn a_full_run_on_a_controller_that_has_every_signal() {
     let silent = file(&files, "signals-tried.tsv").lines().skip(1).filter(|l| l.contains("\tvalid\t") && l.split('\t').nth(12) == Some("0")).count();
     assert_eq!(silent, 0, "every valid signal brought samples");
 }
+
+#[test]
+fn a_controller_in_system_failure_is_left_alone_and_said_plainly() {
+    let fake = FakeRws2::start(Behaviour { system_failure: true, ..vc_like() }).unwrap();
+    let dir = TestDir::new("capture-sysfail");
+    let seen = go(plan_for(&fake, &dir));
+    assert!(seen.text(StepId::Login).contains("system failure"), "{}", seen.text(StepId::Login));
+    assert!(seen.finish.problem.as_deref().is_some_and(|p| p.contains("Restart it")));
+    assert!(!fake.requests().iter().any(|(_, p, _)| p.contains("_istream")), "not one signal asked for");
+    assert_eq!(fake.live_sessions(), 0);
+}
+
+#[test]
+fn a_controller_that_goes_into_system_failure_meanwhile_ends_the_run_at_once() {
+    let fake = FakeRws2::start(vc_like()).unwrap();
+    let dir = TestDir::new("capture-sysfail-later");
+    let mut p = plan_for(&fake, &dir);
+    p.interactive = true;
+    p.sweep_limit = Some(300);
+    p.record_seconds = 0;
+    let seen = go_with(p, Arc::new(Control::default()), |e, _| {
+        if matches!(e, Event::Progress(p) if p.starts_with("sweep: 40 ")) {
+            fake.log_event(0, 10_014, 1, "System failure state", "");
+        }
+    });
+    assert!(seen.asked().is_empty(), "nothing to ask about: {:?}", seen.asked());
+    assert_eq!(seen.state(StepId::Sweep), StepState::Partial, "{}", seen.text(StepId::Sweep));
+    assert!(seen.text(StepId::Axes).contains("went into system failure"), "{}", seen.text(StepId::Axes));
+    assert_eq!(seen.state(StepId::Motion), StepState::Skipped);
+    assert!(fake.streams().is_empty() && seen.finish.zip.is_some());
+}

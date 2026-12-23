@@ -188,6 +188,7 @@ const DEFECTS_LOGGED: u32 = 20;
 const SILENT_BATCHES: u32 = 6;
 const TEXT_SIGNALS: [u32; 6] = [221, 222, 225, 9872, 9873, 9875];
 const FAST_RATE: u32 = 1;
+const SYSTEM_FAILURE: &str = "the controller is in system failure, so it cannot read signals. Restart it, wait until the FlexPendant shows no failure, and run this again";
 const FAST_SIGNALS: [u32; 12] = [4000, 4001, 4002, 6466, 1718, 8315, 5000, 5027, 5005, 970, 1246, 9876];
 const FAST_TOGETHER: usize = 6;
 
@@ -678,6 +679,9 @@ impl Run {
                 if v.starts_with('6') || v.starts_with('5') {
                     return (StepState::Failed, format!("this is RobotWare {v} (an IRC5). ABB Signal Spy itself already reads those; this tool is for OmniCore only"));
                 }
+                if self.system_failure() {
+                    return (StepState::Failed, SYSTEM_FAILURE.into());
+                }
                 (StepState::Done, format!("logged in; RobotWare {}, system \"{}\"", if v.is_empty() { "?" } else { &v }, name))
             }
             Ok(r) if r.status == 403 => (StepState::Failed, "this user is not allowed to read the controller over the network (HTTP 403). Try another user".into()),
@@ -697,6 +701,10 @@ impl Run {
                 None
             }
         }
+    }
+
+    fn system_failure(&mut self) -> bool {
+        self.get_text("/rw/panel/ctrl-state").is_some_and(|t| xhtml::parse(&t).items.iter().any(|i| i.span("ctrlstate") == Some("sysfail")))
     }
 
     fn program_running(&mut self) -> Option<bool> {

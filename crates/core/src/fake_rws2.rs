@@ -60,6 +60,7 @@ pub struct Behaviour {
     pub domain_capacity: usize,
     pub digest_login: bool,
     pub no_infostream: bool,
+    pub system_failure: bool,
     pub program_running: bool,
     pub moving_axes: Vec<u8>,
     pub text_places: u32,
@@ -96,6 +97,7 @@ impl Default for Behaviour {
             domain_capacity: 50,
             digest_login: false,
             no_infostream: false,
+            system_failure: false,
             program_running: false,
             moving_axes: Vec::new(),
             text_places: 4,
@@ -562,7 +564,7 @@ fn handle(req: &Req, st: &mut State, token: &str) -> Answer {
             answer(200, format!(r#"{HEAD}<div class="state"><ul><li class="ctrl-identity-info" title="identity"><span class="ctrl-name">{}</span><span class="ctrl-type">{}</span></li></ul></div>{FOOT}"#, xml_escape(&b.system_name), xml_escape(&b.ctrl_type)))
         }
         ("GET", "/rw/rapid/execution") => answer(200, format!(r#"{HEAD}<div class="state"><ul><li class="rap-execution" title="execution"><span class="ctrlexecstate">{}</span><span class="cycle">forever</span></li></ul></div>{FOOT}"#, if st.b().program_running { "running" } else { "stopped" })),
-        ("GET", "/rw/panel/ctrl-state") => answer(200, format!(r#"{HEAD}<div class="state"><ul><li class="pnl-ctrlstate" title="ctrl-state"><span class="ctrlstate">motoroff</span></li></ul></div>{FOOT}"#)),
+        ("GET", "/rw/panel/ctrl-state") => answer(200, format!(r#"{HEAD}<div class="state"><ul><li class="pnl-ctrlstate" title="ctrl-state"><span class="ctrlstate">{}</span></li></ul></div>{FOOT}"#, if st.b().system_failure { "sysfail" } else { "motoroff" })),
         ("GET", "/rw/devices") => answer(200, format!(r#"{HEAD}<div class="state"><a href="" rel="self"/><ul><li class="dev-id-li" title="HW_DEVICES"><a href="HW_DEVICES" rel="self"/><span class="name">Hardware Devices</span></li></ul></div>{FOOT}"#).replace("https://fake/", "https://fake/rw/devices/")),
         ("GET", "/rw/devices/HW_DEVICES") => answer(200, format!(r#"{HEAD}<div class="state"><ul><li class="dev-id-li" title="DRIVE_LINK1"><a href="HW_DEVICES/DRIVE_LINK1" rel="self"/><span class="name">Drive</span></li><li class="dev-id-li" title="LAN_PORT1"><a href="HW_DEVICES/LAN_PORT1" rel="self"/></li></ul></div>{FOOT}"#).replace("https://fake/", "https://fake/rw/devices/")),
         ("GET", "/rw/devices/HW_DEVICES/DRIVE_LINK1") => answer(200, format!(r#"{HEAD}<div class="state"><ul><li class="dev-id-li" title="DRIVELINK1_POWER_UNIT_INFO"><a href="DRIVE_LINK1/DRIVELINK1_POWER_UNIT_INFO" rel="self"/></li><li class="dev-id-li" title="DRIVE_LINK1"><a href="DRIVE_LINK1" rel="self"/></li></ul></div>{FOOT}"#).replace("https://fake/", "https://fake/rw/devices/HW_DEVICES/")),
